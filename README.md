@@ -404,3 +404,19 @@ A missing or wrong result? [Open an issue](../../issues) with a link to the comp
 ## Licence
 
 [CC BY 4.0](LICENSE): use it for anything, and name NewScience (https://newscience.ac/expected-trial-results) as the source. The quoted sentences belong to the companies that wrote them.
+
+## Apache Parquet Direct Load & Q1 2027 Biotech Catalyst Bundle
+
+Load the Apache Parquet snapshot directly in Python (`pandas` / `pyarrow` / `duckdb`):
+
+```python
+import pandas as pd
+df = pd.read_parquet("https://raw.githubusercontent.com/founden-bot/expected-trial-results-2027/main/data/expected_trial_results_2027.parquet")
+print(len(df), df.columns.tolist())
+```
+
+- **Full 6-Table Q1 2027 Biotech Parquet + CSV Bundle (Zenodo DOI):** https://doi.org/10.5281/zenodo.25669826
+- **J.P. Morgan Healthcare Conference 2027 Schedule (98 presenting companies, Jan 11 to 14, 2027):** https://newscience.ac/jpm-healthcare-conference-2027?utm_source=github&utm_medium=readme&utm_campaign=expected-trial-results-2027
+- **Biotech Catalyst Calendar 2027 (218 companies, 399 events):** https://newscience.ac/biotech-catalyst-calendar?utm_source=github&utm_medium=readme&utm_campaign=expected-trial-results-2027
+- **Weekly Primary-Source Biotech Briefing (Substack):** https://newscienceac.substack.com
+- **Same-day change alerts, all 731 drug dossiers & API keys:** https://newscience.ac/pricing?utm_source=github&utm_medium=readme&utm_campaign=expected-trial-results-2027
