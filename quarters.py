@@ -69,7 +69,7 @@ def main():
             if more:
                 body += ["", f"## Phase 3 results the company only placed in the {wider[0]} of 2027", "", table(more)]
         body += ["", f"Every result with the company's own sentence, and an email when one is reported, moved or stopped: [{SITE[8:]}/expected-trial-results]({SITE}/expected-trial-results). "
-                 f"FDA decisions by month: [PDUFA calendar](https://github.com/founden-bot/pdufa-calendar). To see only your own companies, [paste your tickers]({SITE}/biotech-watchlist).", "",
+                 f"FDA decisions by month: [PDUFA calendar](https://github.com/founden-bot/pdufa-calendar). To see only your own companies, [paste your tickers]({SITE}/biotech-watchlist). [Researcher Pro]({SITE}/pricing) gives every list whole as a file and an email the same day an FDA or trial date moves: free for 21 days without a card, then $49 a month.", "",
                  "Refreshed every day. Data: CC BY 4.0. This is not investment advice."]
         body, title = "\n".join(body), f"{title}: biotech trial results expected, by company"
         if not write:
