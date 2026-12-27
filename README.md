@@ -415,9 +415,10 @@ df = pd.read_parquet("https://raw.githubusercontent.com/founden-bot/expected-tri
 print(len(df), df.columns.tolist())
 ```
 
-- [Six clinical datasets, CSV and Parquet](https://doi.org/10.5281/zenodo.25677475) (version 1.1.0, with corrected event titles and company identifiers)
+- **Look up one drug, company, ticker or trial:** `https://newscience.ac/verify/<name>`, for example [SRPT](https://newscience.ac/verify/SRPT?utm_source=github&utm_medium=readme&utm_campaign=lookup) or [imlifidase](https://newscience.ac/verify/imlifidase?utm_source=github&utm_medium=readme&utm_campaign=lookup). As JSON: `https://newscience.ac/api/v1/verify-trial?q=SRPT`. No key.
+- [Six clinical datasets, CSV and Parquet](https://doi.org/10.5281/zenodo.25679262) (version 1.1.1, with corrected FDA dates)
 - [JPM meeting planner for Excel and the browser](https://github.com/founden-bot/jpm-healthcare-conference-2027#plan-coverage-by-company) to divide talks among colleagues and prepare questions from upcoming filings and trial results
 - **J.P. Morgan Healthcare Conference 2027 Schedule (98 presenting companies, Jan 11 to 14, 2027):** https://newscience.ac/jpm-healthcare-conference-2027?utm_source=github&utm_medium=readme&utm_campaign=expected-trial-results-2027
-- **Biotech Catalyst Calendar 2027 (218 companies, 399 events):** https://newscience.ac/biotech-catalyst-calendar?utm_source=github&utm_medium=readme&utm_campaign=expected-trial-results-2027
+- **Biotech Catalyst Calendar 2027 (conference talks, expected trial results and FDA dates by company):** https://newscience.ac/biotech-catalyst-calendar?utm_source=github&utm_medium=readme&utm_campaign=expected-trial-results-2027
 - **Weekly Primary-Source Biotech Briefing (Substack):** https://newscienceac.substack.com
 - **Same-day change alerts, all 731 drug dossiers & API keys:** https://newscience.ac/pricing?utm_source=github&utm_medium=readme&utm_campaign=expected-trial-results-2027
