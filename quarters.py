@@ -55,20 +55,10 @@ def main():
     read_on = dt.date.fromisoformat(feed["read_on"])
     write = "GITHUB_TOKEN" in os.environ
     there = {r["tag_name"]: r for r in github("GET", API + "?per_page=100")} if write else {}
-    # These two earlier editions of the calendar are referenced directly. Refresh them from the same data.
-    q1 = [t for t in PARTS[0][3] if t not in ("around the end of 2026 or early in 2027", "early in 2027")]
-    q2 = [t for t in PARTS[1][3] if t != "in the middle of 2027"]
-    first = q1 + q2 + PARTS[0][4][1]
-    editions = PARTS + [
-        ("first-quarter", "Clinical trial results expected in Q1 2027", "the first quarter of 2027", q1, None),
-        ("phase-3-first-half", "Phase 3 results expected in the first half of 2027", "the first half of 2027", first, None),
-    ]
-    for tag, title, label, times, wider in editions:
+    for tag, title, label, times, wider in PARTS:
         order = lambda r: (times.index(r["expected"]) if r["expected"] in times else 99, r["company"].lower())
         rows = sorted((r for r in waiting if r["expected"] in times), key=order)
         late, early = [r for r in rows if "3" in r["phase"]], [r for r in rows if "3" not in r["phase"]]
-        if tag == "phase-3-first-half":
-            early = []
         if not late:
             continue
         sizes = f"{len(late)} Phase 3 results"
@@ -77,12 +67,11 @@ def main():
         body = [f"Companies expect **{sizes}** in {label}. We checked the announcements on "
                 f"{read_on:%B} {read_on.day}, {read_on.year}. Phase 3 includes combined Phase 2/3 trials. Each row keeps the time window the company gave.", "",
                 "## Phase 3", "", table(late)]
-        if tag == "first-quarter":
-            body[0] += " This count requires a named month or quarter. [The broader list](https://github.com/founden-bot/expected-trial-results-2027/releases/tag/2027-q1) also covers estimates around the start of the year."
-        elif tag == "2027-q1":
-            body[0] += " This includes early 2027 and estimates crossing the year boundary. [See only named months or quarters](https://github.com/founden-bot/expected-trial-results-2027/releases/tag/first-quarter)."
-        elif tag == "phase-3-first-half":
-            body[0] += " We include explicit months, quarters and the first half, excluding estimates given only as early or midyear."
+        if tag == "2027-q1":
+            broad = {"around the end of 2026 or early in 2027", "early in 2027"}
+            exact = sum(r["expected"] not in broad for r in rows)
+            body[0] += (f" Of these {len(rows)} results, companies placed {exact} in a named month or quarter "
+                        f"and {len(rows) - exact} around the start of the year.")
         if early:
             body += ["", "## Phase 2 and earlier", "", table(early)]
         if wider:
