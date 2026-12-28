@@ -15,7 +15,7 @@ It is refreshed every day.
 <!-- list:start -->
 **296 trial results that 175 companies expect.** Reports last read on December 28, 2026.
 
-219 upcoming announcements have a primary completion date across 218 trials. Of these trials, 43 list primary completion in 2028 or later. A company can release early results before it finishes collecting data for the main outcome. [Compare the dates in the notebook](analysis/primary-completion.ipynb).
+219 upcoming announcements have a primary completion date across 218 trials. Of these trials, 43 list primary completion in 2028 or later. A company can release early results before it finishes collecting data for the main outcome. [Compare the dates and filter by trial](https://newscience.ac/expected-trial-results/primary-completion-dates?utm_source=github&utm_medium=readme&utm_campaign=trial_dates).
 
 ### Expected around the end of 2026 or early in 2027
 
