@@ -19,6 +19,19 @@ FEED = "https://newscience.ac/api/v1/expected-readouts"
 HERE = pathlib.Path(__file__).resolve().parent
 DATA = HERE / "data"
 FIELDS = ["drug", "company", "ticker", "for", "trial", "phase", "pivotal", "expected", "status", "quote", "source_url", "announced_on", "url"]
+DATES = ["primary_completion", "primary_completion_actual", "earlier_completion", "earlier_plan_on", "moved_later"]
+FIELDS += ["nct", "analysis", *DATES, "registry_checked_on", "registry_url"]
+
+
+def flatten(row):
+    trial = row.get("registry") or {}
+    nct = row.get("nct")
+    if trial and (not nct or nct != trial["nct"]):
+        raise ValueError("Mismatched trial number")
+    return {**row, **{k: trial.get(k) for k in DATES}, "registry_checked_on": trial.get("checked_on"),
+            "registry_url": f"https://clinicaltrials.gov/study/{nct}" if nct else None}
+
+
 START, END = "<!-- list:start -->", "<!-- list:end -->"
 
 
@@ -38,7 +51,10 @@ def table(rows):
     out = ["| Drug | Company | For | Trial | Phase | Source |", "|---|---|---|---|---|---|"]
     for row in rows:
         company = cell(row["company"]) + (f" ({row['ticker']})" if row.get("ticker") else "")
-        out.append(f"| [{cell(row['drug'])}]({row['url']}) | {company} | {cell(row['for'])} | {cell(row.get('trial'))} | {cell(row['phase'])} | [{row['announced_on']}]({row['source_url']}) |")
+        label = cell(row.get("trial"))
+        if row.get("nct"):
+            label = (label + " [" + row["nct"] + "](https://clinicaltrials.gov/study/" + row["nct"] + ")").strip()
+        out.append(f"| [{cell(row['drug'])}]({row['url']}) | {company} | {cell(row['for'])} | {label} | {cell(row['phase'])} | [{row['announced_on']}]({row['source_url']}) |")
     return "\n".join(out)
 
 
@@ -52,7 +68,7 @@ def main():
     sheet = io.StringIO()
     writer = csv.DictWriter(sheet, fieldnames=FIELDS, extrasaction="ignore", lineterminator="\n")
     writer.writeheader()
-    writer.writerows(rows)
+    writer.writerows(flatten(row) for row in rows)
     (DATA / "expected-trial-results.csv").write_text(sheet.getvalue(), encoding="utf-8")
     (DATA / "expected-trial-results.json").write_text(json.dumps(feed, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
 
@@ -60,6 +76,14 @@ def main():
     read_on = dt.date.fromisoformat(feed["read_on"])
     companies = len({row["company"] for row in waiting})
     parts = [f"**{len(waiting)} trial results that {companies} companies expect.** Reports last read on {read_on:%B} {read_on.day}, {read_on.year}."]
+    linked = [row["registry"] for row in waiting if (row.get("registry") or {}).get("primary_completion")]
+    distinct = {item["nct"]: item for item in linked}
+    if distinct:
+        after = sum(int(t["primary_completion"][:4]) > 2027 for t in distinct.values())
+        parts.append(f"{len(linked)} upcoming announcements have a primary completion date across {len(distinct)} trials. "
+                     f"Of these trials, {after} list primary completion in 2028 or later. A company can release early results "
+                     "before it finishes collecting data for the main outcome. "
+                     "[Compare the dates and filter by trial](https://newscience.ac/expected-trial-results/primary-completion-dates?utm_source=github&utm_medium=readme&utm_campaign=trial_dates).")
     # The feed is in the order of time, so the first row of each time says where its table goes.
     for when in dict.fromkeys(row["expected"] for row in waiting):
         parts.append(f"### Expected {when}\n\n{table([row for row in waiting if row['expected'] == when])}")
