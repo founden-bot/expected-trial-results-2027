@@ -7,6 +7,7 @@ Which drug companies expect which trial results in 2027, and when: each with the
 - [See it by company, with FDA dates beside it](https://newscience.ac/biotech-catalyst-calendar)
 - One part of the year on one page: Phase 3 readouts in [Q1 2027](https://github.com/founden-bot/expected-trial-results-2027/releases/tag/2027-q1), [Q2 2027](https://github.com/founden-bot/expected-trial-results-2027/releases/tag/2027-q2) and [the second half of 2027](https://github.com/founden-bot/expected-trial-results-2027/releases/tag/2027-second-half)
 - [When 2027 results come before the trial finishes collecting its main data](analysis/README.md) with a dated CSV and a Python notebook
+- [Excel workbooks for the first quarter and full calendar](https://github.com/founden-bot/expected-trial-results-2027/releases/tag/excel-2026-12-28) with links to study records and paper searches. Fixed snapshot from 28 December 2026.
 - [CSV](data/expected-trial-results.csv), [JSON](data/expected-trial-results.json)
 - Live feed: `https://newscience.ac/api/v1/expected-readouts` (add `?format=csv`)
 
