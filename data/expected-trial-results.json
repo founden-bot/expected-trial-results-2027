@@ -1,8 +1,9 @@
 {
  "source": "NewScience",
  "page": "https://newscience.ac/expected-trial-results",
- "read_on": "2026-12-26",
- "count": 295,
+ "read_on": "2026-12-28",
+ "count": 297,
+ "registry_note": "Primary completion is when the trial finishes collecting data for its main outcome. A company can announce interim results earlier or release its findings later.",
  "expected_results": [
   {
    "slug": "briumvi-subcutaneous-ms",
@@ -19,10 +20,12 @@
    "status": "waiting",
    "expected": "around the end of 2026 or early in 2027",
    "url": "https://newscience.ac/expected-trial-results/briumvi-subcutaneous-ms",
-   "program_url": "https://newscience.ac/programs/ublituximab-briumvi-ultimate1"
+   "program_url": "https://newscience.ac/programs/ublituximab-briumvi-ultimate1",
+   "registry": null
   },
   {
    "slug": "vensobafusp-alfa-iga-nephropathy",
+   "analysis": "Interim data at 13 weeks",
    "drug": "vensobafusp alfa",
    "company": "Jasper Therapeutics",
    "ticker": "JSPR",
@@ -36,10 +39,12 @@
    "status": "waiting",
    "expected": "in January 2027",
    "url": "https://newscience.ac/expected-trial-results/vensobafusp-alfa-iga-nephropathy",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "tx45-ph-hfpef-apex",
+   "nct": "NCT06616974",
    "drug": "TX45",
    "company": "Tectonic Therapeutic",
    "ticker": "TECX",
@@ -53,10 +58,20 @@
    "status": "waiting",
    "expected": "in January 2027",
    "url": "https://newscience.ac/expected-trial-results/tx45-ph-hfpef-apex",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06616974",
+    "primary_completion": "2026-11-24",
+    "primary_completion_actual": false,
+    "earlier_completion": "2026-10-09",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "bem-rzr-hepatitis-c-c-forward",
+   "nct": "NCT07037277",
    "drug": "bemnifosbuvir/ruzasvir (BEM/RZR)",
    "company": "Atea Pharmaceuticals",
    "ticker": "AVIR",
@@ -70,10 +85,21 @@
    "status": "waiting",
    "expected": "early in 2027",
    "url": "https://newscience.ac/expected-trial-results/bem-rzr-hepatitis-c-c-forward",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07037277",
+    "primary_completion": "2026-12",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "aficamten-children-cedar-hcm",
+   "analysis": "Adolescent group",
+   "nct": "NCT06412666",
    "drug": "aficamten",
    "company": "Cytokinetics",
    "ticker": "CYTK",
@@ -87,10 +113,20 @@
    "status": "waiting",
    "expected": "early in 2027",
    "url": "https://newscience.ac/expected-trial-results/aficamten-children-cedar-hcm",
-   "program_url": "https://newscience.ac/programs/aficamten-myqorzo-sequoia"
+   "program_url": "https://newscience.ac/programs/aficamten-myqorzo-sequoia",
+   "registry": {
+    "nct": "NCT06412666",
+    "primary_completion": "2030-01",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "kb803-deb-corneal-abrasions-iolite",
+   "nct": "NCT07016750",
    "drug": "KB803",
    "company": "Krystal Biotech",
    "ticker": "KRYS",
@@ -104,10 +140,20 @@
    "status": "waiting",
    "expected": "early in 2027",
    "url": "https://newscience.ac/expected-trial-results/kb803-deb-corneal-abrasions-iolite",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07016750",
+    "primary_completion": "2026-12",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "mze829-apol1-kidney-disease-horizon",
+   "nct": "NCT06830629",
    "drug": "MZE829",
    "company": "Maze Therapeutics",
    "ticker": "MAZE",
@@ -121,7 +167,16 @@
    "status": "waiting",
    "expected": "early in 2027",
    "url": "https://newscience.ac/expected-trial-results/mze829-apol1-kidney-disease-horizon",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06830629",
+    "primary_completion": "2027-03",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "sonelokimab-psoriatic-arthritis-p-olaris",
@@ -138,10 +193,13 @@
    "status": "waiting",
    "expected": "early in 2027",
    "url": "https://newscience.ac/expected-trial-results/sonelokimab-psoriatic-arthritis-p-olaris",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "inaxaplin-apol1-kidney-amplitude",
+   "analysis": "Interim analysis at 48 weeks",
+   "nct": "NCT05312879",
    "drug": "inaxaplin",
    "company": "Vertex",
    "ticker": "VRTX",
@@ -155,10 +213,21 @@
    "status": "waiting",
    "expected": "early in 2027",
    "url": "https://newscience.ac/expected-trial-results/inaxaplin-apol1-kidney-amplitude",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT05312879",
+    "primary_completion": "2028-06-02",
+    "primary_completion_actual": false,
+    "earlier_completion": "2026-05-31",
+    "earlier_plan_on": "2022-11-02",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "aln-6400-hht",
+   "analysis": "Phase 2 data",
+   "nct": "NCT06659640",
    "drug": "ALN-6400",
    "company": "Alnylam",
    "ticker": "ALNY",
@@ -172,10 +241,20 @@
    "status": "waiting",
    "expected": "in February 2027",
    "url": "https://newscience.ac/expected-trial-results/aln-6400-hht",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06659640",
+    "primary_completion": "2028-01-05",
+    "primary_completion_actual": false,
+    "earlier_completion": "2025-09-10",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "buntanetap-alzheimers-duet-ad",
+   "nct": "NCT06709014",
    "drug": "buntanetap",
    "company": "Annovis",
    "ticker": "ANVS",
@@ -189,10 +268,21 @@
    "status": "waiting",
    "expected": "in March 2027",
    "url": "https://newscience.ac/expected-trial-results/buntanetap-alzheimers-duet-ad",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06709014",
+    "primary_completion": "2027-12",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "tedopi-lung-cancer-artemia",
+   "analysis": "Futility analysis",
+   "nct": "NCT06472245",
    "drug": "Tedopi",
    "company": "OSE Immunotherapeutics",
    "ticker": null,
@@ -206,7 +296,16 @@
    "status": "waiting",
    "expected": "in March 2027",
    "url": "https://newscience.ac/expected-trial-results/tedopi-lung-cancer-artemia",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06472245",
+    "primary_completion": "2028-05-01",
+    "primary_completion_actual": false,
+    "earlier_completion": "2027-12-15",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "ampligen-pancreatic-cancer-duripanc",
@@ -223,7 +322,8 @@
    "status": "waiting",
    "expected": "in the first quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/ampligen-pancreatic-cancer-duripanc",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "zoryve-foam-hidradenitis",
@@ -240,10 +340,12 @@
    "status": "waiting",
    "expected": "in the first quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/zoryve-foam-hidradenitis",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "ars-2-chronic-hives",
+   "analysis": "Interim data",
    "drug": "ARS-2",
    "company": "ARS Pharma",
    "ticker": "SPRY",
@@ -257,10 +359,12 @@
    "status": "waiting",
    "expected": "in the first quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/ars-2-chronic-hives",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "solriamfetol-binge-eating-engage",
+   "nct": "NCT06413433",
    "drug": "solriamfetol",
    "company": "Axsome Therapeutics",
    "ticker": "AXSM",
@@ -274,10 +378,20 @@
    "status": "waiting",
    "expected": "in the first quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/solriamfetol-binge-eating-engage",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06413433",
+    "primary_completion": "2026-12",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "icovamenib-diabetes-covalent-211",
+   "nct": "NCT07502495",
    "drug": "icovamenib",
    "company": "Biomea Fusion",
    "ticker": "BMEA",
@@ -291,10 +405,20 @@
    "status": "waiting",
    "expected": "in the first quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/icovamenib-diabetes-covalent-211",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07502495",
+    "primary_completion": "2027-03",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "milvexian-atrial-fibrillation-librexia-af",
+   "nct": "NCT05757869",
    "drug": "milvexian",
    "company": "Bristol Myers Squibb",
    "ticker": "BMY",
@@ -308,10 +432,20 @@
    "status": "waiting",
    "expected": "in the first quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/milvexian-atrial-fibrillation-librexia-af",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT05757869",
+    "primary_completion": "2026-12-08",
+    "primary_completion_actual": false,
+    "earlier_completion": "2027-03-05",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": false,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "descartes-08-myasthenia-aurora",
+   "nct": "NCT06799247",
    "drug": "Descartes-08",
    "company": "Cartesian Therapeutics",
    "ticker": "RNAC",
@@ -325,10 +459,21 @@
    "status": "waiting",
    "expected": "in the first quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/descartes-08-myasthenia-aurora",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06799247",
+    "primary_completion": "2026-12-30",
+    "primary_completion_actual": false,
+    "earlier_completion": "2026-11-30",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": false,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "dm199-ischemic-stroke-remedy2",
+   "analysis": "Interim analysis",
+   "nct": "NCT05065216",
    "drug": "DM199",
    "company": "DiaMedica Therapeutics",
    "ticker": "DMAC",
@@ -342,10 +487,21 @@
    "status": "waiting",
    "expected": "in the first quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/dm199-ischemic-stroke-remedy2",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT05065216",
+    "primary_completion": "2026-12",
+    "primary_completion_actual": false,
+    "earlier_completion": "2023-09-30",
+    "earlier_plan_on": "2022-11-02",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "z-basivarsen-dm1-achieve",
+   "analysis": "Results from the expansion group",
+   "nct": "NCT05481879",
    "drug": "z-basivarsen",
    "company": "Dyne Therapeutics",
    "ticker": "DYN",
@@ -359,10 +515,20 @@
    "status": "waiting",
    "expected": "in the first quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/z-basivarsen-dm1-achieve",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT05481879",
+    "primary_completion": "2029-07",
+    "primary_completion_actual": false,
+    "earlier_completion": "2026-07-31",
+    "earlier_plan_on": "2022-11-02",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "turletricin-mould-infection-treat-1",
+   "nct": "NCT07215273",
    "drug": "turletricin",
    "company": "Elion Therapeutics",
    "ticker": null,
@@ -376,7 +542,16 @@
    "status": "waiting",
    "expected": "in the first quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/turletricin-mould-infection-treat-1",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07215273",
+    "primary_completion": "2026-12",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "zelicapavir-rsv-children-lotus",
@@ -393,10 +568,12 @@
    "status": "waiting",
    "expected": "in the first quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/zelicapavir-rsv-children-lotus",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "zanzalintinib-kidney-cancer-stellar-304",
+   "nct": "NCT05678673",
    "drug": "zanzalintinib",
    "company": "Exelixis",
    "ticker": "EXEL",
@@ -410,7 +587,16 @@
    "status": "waiting",
    "expected": "in the first quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/zanzalintinib-kidney-cancer-stellar-304",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT05678673",
+    "primary_completion": "2026-12-15",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "padeliporfin-urothelial-cancer-enlighted",
@@ -427,10 +613,12 @@
    "status": "waiting",
    "expected": "in the first quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/padeliporfin-urothelial-cancer-enlighted",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "lam-001-bronchiolitis-obliterans",
+   "nct": "NCT06018766",
    "drug": "LAM-001",
    "company": "IRulya Therapeutics",
    "ticker": "IRLA",
@@ -444,10 +632,12 @@
    "status": "waiting",
    "expected": "in the first quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/lam-001-bronchiolitis-obliterans",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "sotagliflozin-hcm-sonata",
+   "nct": "NCT06481891",
    "drug": "sotagliflozin",
    "company": "Lexicon Pharmaceuticals",
    "ticker": "LXRX",
@@ -461,10 +651,20 @@
    "status": "waiting",
    "expected": "in the first quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/sotagliflozin-hcm-sonata",
-   "program_url": "https://newscience.ac/programs/sotagliflozin-inpefa"
+   "program_url": "https://newscience.ac/programs/sotagliflozin-inpefa",
+   "registry": {
+    "nct": "NCT06481891",
+    "primary_completion": "2027-01",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "volixibat-primary-biliary-cholangitis-vantage",
+   "nct": "NCT05050136",
    "drug": "Volixibat",
    "company": "Mirum Pharmaceuticals",
    "ticker": "MIRM",
@@ -478,10 +678,20 @@
    "status": "waiting",
    "expected": "in the first quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/volixibat-primary-biliary-cholangitis-vantage",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT05050136",
+    "primary_completion": "2027-01",
+    "primary_completion_actual": false,
+    "earlier_completion": "2023-12-31",
+    "earlier_plan_on": "2022-11-02",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "annamycin-acute-myeloid-leukemia-miracle",
+   "nct": "NCT06788756",
    "drug": "Annamycin",
    "company": "Moleculin Biotech",
    "ticker": "MBRX",
@@ -495,10 +705,20 @@
    "status": "waiting",
    "expected": "in the first quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/annamycin-acute-myeloid-leukemia-miracle",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06788756",
+    "primary_completion": "2029-08",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "sonelokimab-psoriatic-arthritis-izar-2",
+   "nct": "NCT06641089",
    "drug": "sonelokimab",
    "company": "MoonLake",
    "ticker": "MLTX",
@@ -512,10 +732,21 @@
    "status": "waiting",
    "expected": "in the first quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/sonelokimab-psoriatic-arthritis-izar-2",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06641089",
+    "primary_completion": "2027-01-04",
+    "primary_completion_actual": false,
+    "earlier_completion": "2027-01-15",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": false,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "obicetrapib-cardiovascular-disease-prevail",
+   "analysis": "Interim analysis results",
+   "nct": "NCT05202509",
    "drug": "obicetrapib",
    "company": "NewAmsterdam Pharma",
    "ticker": "NAMS",
@@ -529,7 +760,16 @@
    "status": "waiting",
    "expected": "in the first quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/obicetrapib-cardiovascular-disease-prevail",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT05202509",
+    "primary_completion": "2027-12",
+    "primary_completion_actual": false,
+    "earlier_completion": "2026-12-31",
+    "earlier_plan_on": "2022-11-02",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "evenamide-schizophrenia-enigma-trs-1",
@@ -546,10 +786,12 @@
    "status": "waiting",
    "expected": "in the first quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/evenamide-schizophrenia-enigma-trs-1",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "ocu400-retinitis-pigmentosa-limelight",
+   "nct": "NCT06388200",
    "drug": "OCU400",
    "company": "Ocugen",
    "ticker": "OCGN",
@@ -563,10 +805,20 @@
    "status": "waiting",
    "expected": "in the first quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/ocu400-retinitis-pigmentosa-limelight",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06388200",
+    "primary_completion": "2027-02-12",
+    "primary_completion_actual": false,
+    "earlier_completion": "2025-06-30",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "palazestrant-breast-cancer-opera-01",
+   "nct": "NCT06016738",
    "drug": "palazestrant (OP-1250)",
    "company": "Olema Oncology",
    "ticker": "OLMA",
@@ -580,10 +832,20 @@
    "status": "waiting",
    "expected": "in the first quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/palazestrant-breast-cancer-opera-01",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06016738",
+    "primary_completion": "2026-10-31",
+    "primary_completion_actual": false,
+    "earlier_completion": "2026-06-30",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "orka-002-psoriasis-orca-surge",
+   "nct": "NCT07474792",
    "drug": "ORKA-002",
    "company": "Oruka Therapeutics",
    "ticker": "ORKA",
@@ -597,10 +859,21 @@
    "status": "waiting",
    "expected": "in the first quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/orka-002-psoriasis-orca-surge",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07474792",
+    "primary_completion": "2027-10",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "deucrictibant-acquired-angioedema-creaate",
+   "analysis": "Part 1 results",
+   "nct": "NCT07266805",
    "drug": "deucrictibant",
    "company": "Pharvaris",
    "ticker": "PHVS",
@@ -614,10 +887,20 @@
    "status": "waiting",
    "expected": "in the first quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/deucrictibant-acquired-angioedema-creaate",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07266805",
+    "primary_completion": "2027-06",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "forazapadin-duchenne-basecamp",
+   "nct": "NCT07287189",
    "drug": "forazapadin",
    "company": "Satellos",
    "ticker": "MSLE",
@@ -631,10 +914,20 @@
    "status": "waiting",
    "expected": "in the first quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/forazapadin-duchenne-basecamp",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07287189",
+    "primary_completion": "2027-03-31",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "axatilimab-ruxolitinib-gvhd",
+   "nct": "NCT06388564",
    "drug": "axatilimab",
    "company": "Syndax",
    "ticker": "SNDX",
@@ -648,10 +941,20 @@
    "status": "waiting",
    "expected": "in the first quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/axatilimab-ruxolitinib-gvhd",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06388564",
+    "primary_completion": "2026-10-01",
+    "primary_completion_actual": true,
+    "earlier_completion": "2027-06-01",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": false,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "gx-03-atopic-dermatitis",
+   "nct": "NCT07355075",
    "drug": "GX-03",
    "company": "Turn Therapeutics",
    "ticker": "TTRX",
@@ -665,10 +968,20 @@
    "status": "waiting",
    "expected": "in the first quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/gx-03-atopic-dermatitis",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07355075",
+    "primary_completion": "2027-01-20",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "abenacianine-lung-cancer-surgery-visualize-2",
+   "nct": "NCT07499674",
    "drug": "abenacianine",
    "company": "Vergent Bioscience",
    "ticker": null,
@@ -682,10 +995,20 @@
    "status": "waiting",
    "expected": "in the first quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/abenacianine-lung-cancer-surgery-visualize-2",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07499674",
+    "primary_completion": "2026-12-14",
+    "primary_completion_actual": true,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "ycanth-common-warts-cove-2",
+   "nct": "NCT07246590",
    "drug": "YCANTH",
    "company": "Verrica Pharmaceuticals",
    "ticker": "VRCA",
@@ -699,10 +1022,21 @@
    "status": "waiting",
    "expected": "in the first quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/ycanth-common-warts-cove-2",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07246590",
+    "primary_completion": "2026-11",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "enobosarm-weight-loss-plateau",
+   "analysis": "Interim analysis",
+   "nct": "NCT07446998",
    "drug": "enobosarm",
    "company": "Veru",
    "ticker": "VERU",
@@ -716,10 +1050,20 @@
    "status": "waiting",
    "expected": "in the first quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/enobosarm-weight-loss-plateau",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07446998",
+    "primary_completion": "2027-10",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "elebsiran-tobevibart-hepatitis-delta-eclipse-2",
+   "nct": "NCT07128550",
    "drug": "elebsiran and tobevibart",
    "company": "Vir Biotechnology",
    "ticker": "VIR",
@@ -733,16 +1077,26 @@
    "status": "waiting",
    "expected": "in the first quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/elebsiran-tobevibart-hepatitis-delta-eclipse-2",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07128550",
+    "primary_completion": "2029-08",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "elebsiran-tobevibart-hepatitis-delta-eclipse-3",
+   "nct": "NCT07142811",
    "drug": "elebsiran and tobevibart",
    "company": "Vir Biotechnology",
    "ticker": "VIR",
    "for": "chronic hepatitis delta",
    "trial": "ECLIPSE 3",
-   "phase": "3",
+   "phase": "2b",
    "pivotal": true,
    "quote": "Topline data from the ECLIPSE 2 and ECLIPSE 3 trials are expected in the first quarter of 2027.",
    "source_url": "https://www.biospace.com/press-releases/vir-biotechnology-provides-corporate-update-and-reports-third-quarter-2026-financial-results",
@@ -750,10 +1104,20 @@
    "status": "waiting",
    "expected": "in the first quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/elebsiran-tobevibart-hepatitis-delta-eclipse-3",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07142811",
+    "primary_completion": "2029-03",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "4d-150-wet-amd-4front-1",
+   "nct": "NCT06864988",
    "drug": "4D-150",
    "company": "4D Molecular Therapeutics",
    "ticker": "FDMT",
@@ -767,10 +1131,21 @@
    "status": "waiting",
    "expected": "in the second quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/4d-150-wet-amd-4front-1",
-   "program_url": "https://newscience.ac/programs/4d-150-wet-amd"
+   "program_url": "https://newscience.ac/programs/4d-150-wet-amd",
+   "registry": {
+    "nct": "NCT06864988",
+    "primary_completion": "2027-06",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "ap306-high-phosphate-dialysis",
+   "nct": "NCT06712654",
+   "analysis": "Double-blind portion",
    "drug": "AP306",
    "company": "Alebund Pharmaceuticals",
    "ticker": null,
@@ -784,10 +1159,21 @@
    "status": "waiting",
    "expected": "in the second quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/ap306-high-phosphate-dialysis",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06712654",
+    "primary_completion": "2027-02-28",
+    "primary_completion_actual": false,
+    "earlier_completion": "2025-11-30",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "arct-032-cystic-fibrosis",
+   "analysis": "Cohort 4 results",
+   "nct": "NCT06747858",
    "drug": "ARCT-032",
    "company": "Arcturus Therapeutics",
    "ticker": "ARCT",
@@ -801,10 +1187,20 @@
    "status": "waiting",
    "expected": "in the second quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/arct-032-cystic-fibrosis",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06747858",
+    "primary_completion": "2027-06",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "efzofitimod-scleroderma-lung",
+   "nct": "NCT05892614",
    "drug": "efzofitimod",
    "company": "aTyr Pharma",
    "ticker": "ATYR",
@@ -818,10 +1214,20 @@
    "status": "waiting",
    "expected": "in the second quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/efzofitimod-scleroderma-lung",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT05892614",
+    "primary_completion": "2026-04",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "icovamenib-diabetes-covalent-212",
+   "nct": "NCT07502508",
    "drug": "icovamenib",
    "company": "Biomea Fusion",
    "ticker": "BMEA",
@@ -835,7 +1241,16 @@
    "status": "waiting",
    "expected": "in the second quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/icovamenib-diabetes-covalent-212",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07502508",
+    "primary_completion": "2027-06",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "neflamapimod-aphasia",
@@ -852,10 +1267,12 @@
    "status": "waiting",
    "expected": "in the second quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/neflamapimod-aphasia",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "coya-302-als-alstars",
+   "nct": "NCT07161999",
    "drug": "COYA 302",
    "company": "Coya Therapeutics",
    "ticker": "COYA",
@@ -869,10 +1286,21 @@
    "status": "waiting",
    "expected": "in the second quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/coya-302-als-alstars",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07161999",
+    "primary_completion": "2027-04",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "tebentafusp-melanoma-tebe-am",
+   "analysis": "Overall survival results",
+   "nct": "NCT05549297",
    "drug": "tebentafusp",
    "company": "Immunocore",
    "ticker": "IMCR",
@@ -886,10 +1314,21 @@
    "status": "waiting",
    "expected": "in the second quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/tebentafusp-melanoma-tebe-am",
-   "program_url": "https://newscience.ac/programs/kimmtrak-tebentafusp"
+   "program_url": "https://newscience.ac/programs/kimmtrak-tebentafusp",
+   "registry": {
+    "nct": "NCT05549297",
+    "primary_completion": "2028-03",
+    "primary_completion_actual": false,
+    "earlier_completion": "2026-12-31",
+    "earlier_plan_on": "2022-11-02",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "jade101-iga-nephropathy-juniper",
+   "analysis": "Interim data",
+   "nct": "NCT07541287",
    "drug": "JADE101",
    "company": "Jade Biosciences",
    "ticker": "JBIO",
@@ -903,10 +1342,21 @@
    "status": "waiting",
    "expected": "in the second quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/jade101-iga-nephropathy-juniper",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07541287",
+    "primary_completion": "2029-01",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "danicamtiv-dilated-cardiomyopathy-kinship-dcm",
+   "analysis": "Cohort 2 results",
+   "nct": "NCT07210723",
    "drug": "danicamtiv",
    "company": "Kardigan",
    "ticker": "KARD",
@@ -920,7 +1370,16 @@
    "status": "waiting",
    "expected": "in the second quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/danicamtiv-dilated-cardiomyopathy-kinship-dcm",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07210723",
+    "primary_completion": "2027-09",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "ksi-101-macular-edema-inflammation-peak-pinnacle",
@@ -937,10 +1396,12 @@
    "status": "waiting",
    "expected": "in the second quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/ksi-101-macular-edema-inflammation-peak-pinnacle",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "ocu410st-stargardt",
+   "nct": "NCT05956626",
    "drug": "OCU410ST",
    "company": "Ocugen",
    "ticker": "OCGN",
@@ -954,7 +1415,16 @@
    "status": "waiting",
    "expected": "in the second quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/ocu410st-stargardt",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT05956626",
+    "primary_completion": "2026-09-28",
+    "primary_completion_actual": false,
+    "earlier_completion": "2025-10-28",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "rilparencel-diabetic-kidney-disease-proact-1",
@@ -971,7 +1441,8 @@
    "status": "waiting",
    "expected": "in the second quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/rilparencel-diabetic-kidney-disease-proact-1",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "qrx003-netherton-syndrome",
@@ -988,10 +1459,13 @@
    "status": "waiting",
    "expected": "in the second quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/qrx003-netherton-syndrome",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "vs-7375-pancreatic-target-d-201",
+   "analysis": "Initial data",
+   "nct": "NCT07644559",
    "drug": "VS-7375",
    "company": "Verastem Oncology",
    "ticker": "VSTM",
@@ -1005,10 +1479,20 @@
    "status": "waiting",
    "expected": "in the second quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/vs-7375-pancreatic-target-d-201",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07644559",
+    "primary_completion": "2027-06",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "alto-300-major-depression",
+   "nct": "NCT05922878",
    "drug": "ALTO-300",
    "company": "Alto Neuroscience",
    "ticker": "ANRO",
@@ -1022,10 +1506,20 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/alto-300-major-depression",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT05922878",
+    "primary_completion": "2026-12",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "efgartigimod-itp-advance-next",
+   "nct": "NCT06544499",
    "drug": "efgartigimod",
    "company": "argenx",
    "ticker": "ARGX",
@@ -1039,10 +1533,20 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/efgartigimod-itp-advance-next",
-   "program_url": "https://newscience.ac/programs/efgartigimod-vyvgart"
+   "program_url": "https://newscience.ac/programs/efgartigimod-vyvgart",
+   "registry": {
+    "nct": "NCT06544499",
+    "primary_completion": "2028-06",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "azd4144-sepsis-kidney-injury-serenia",
+   "nct": "NCT07215702",
    "drug": "AZD4144",
    "company": "AstraZeneca",
    "ticker": "AZN",
@@ -1056,10 +1560,20 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/azd4144-sepsis-kidney-injury-serenia",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07215702",
+    "primary_completion": "2027-05-11",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "balcinrenone-dapagliflozin-heart-failure-balanced-hf",
+   "nct": "NCT06307652",
    "drug": "balcinrenone/dapagliflozin",
    "company": "AstraZeneca",
    "ticker": "AZN",
@@ -1073,10 +1587,20 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/balcinrenone-dapagliflozin-heart-failure-balanced-hf",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06307652",
+    "primary_completion": "2027-04-16",
+    "primary_completion_actual": false,
+    "earlier_completion": "2027-06-11",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": false,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "baxdrostat-dapagliflozin-ckd-baxduo-baltic",
+   "nct": "NCT07222917",
    "drug": "baxdrostat/dapagliflozin",
    "company": "AstraZeneca",
    "ticker": "AZN",
@@ -1090,10 +1614,20 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/baxdrostat-dapagliflozin-ckd-baxduo-baltic",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07222917",
+    "primary_completion": "2026-12-10",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "calquence-dlbcl-escalade",
+   "nct": "NCT04529772",
    "drug": "Calquence (acalabrutinib) with rituximab and chemotherapy",
    "company": "AstraZeneca",
    "ticker": "AZN",
@@ -1107,10 +1641,20 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/calquence-dlbcl-escalade",
-   "program_url": "https://newscience.ac/programs/acalabrutinib-calquence"
+   "program_url": "https://newscience.ac/programs/acalabrutinib-calquence",
+   "registry": {
+    "nct": "NCT04529772",
+    "primary_completion": "2027-02-22",
+    "primary_completion_actual": false,
+    "earlier_completion": "2026-08-31",
+    "earlier_plan_on": "2022-11-02",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "datroway-lung-cancer-avanzar",
+   "nct": "NCT05687266",
    "drug": "Datroway (datopotamab deruxtecan) with Imfinzi (durvalumab) plus platinum chemotherapy",
    "company": "AstraZeneca",
    "ticker": "AZN",
@@ -1124,10 +1668,20 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/datroway-lung-cancer-avanzar",
-   "program_url": "https://newscience.ac/programs/datopotamab-deruxtecan-datroway"
+   "program_url": "https://newscience.ac/programs/datopotamab-deruxtecan-datroway",
+   "registry": {
+    "nct": "NCT05687266",
+    "primary_completion": "2027-11-01",
+    "primary_completion_actual": false,
+    "earlier_completion": "2027-11-01",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": false,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "datroway-lung-cancer-tropion-lung07",
+   "nct": "NCT05555732",
    "drug": "Datroway (datopotamab deruxtecan) with pembrolizumab",
    "company": "AstraZeneca",
    "ticker": "AZN",
@@ -1141,10 +1695,20 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/datroway-lung-cancer-tropion-lung07",
-   "program_url": "https://newscience.ac/programs/datopotamab-deruxtecan-datroway"
+   "program_url": "https://newscience.ac/programs/datopotamab-deruxtecan-datroway",
+   "registry": {
+    "nct": "NCT05555732",
+    "primary_completion": "2029-05-11",
+    "primary_completion_actual": false,
+    "earlier_completion": "2027-08-31",
+    "earlier_plan_on": "2022-11-02",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "datroway-lung-cancer-tropion-lung08",
+   "nct": "NCT05215340",
    "drug": "Datroway (datopotamab deruxtecan) with pembrolizumab",
    "company": "AstraZeneca",
    "ticker": "AZN",
@@ -1158,10 +1722,20 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/datroway-lung-cancer-tropion-lung08",
-   "program_url": "https://newscience.ac/programs/datopotamab-deruxtecan-datroway"
+   "program_url": "https://newscience.ac/programs/datopotamab-deruxtecan-datroway",
+   "registry": {
+    "nct": "NCT05215340",
+    "primary_completion": "2030-03-04",
+    "primary_completion_actual": false,
+    "earlier_completion": "2026-06-30",
+    "earlier_plan_on": "2022-11-02",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "datroway-lung-cancer-tropion-lung15",
+   "nct": "NCT06417814",
    "drug": "Datroway (datopotamab deruxtecan) with or without Tagrisso (osimertinib)",
    "company": "AstraZeneca",
    "ticker": "AZN",
@@ -1175,10 +1749,20 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/datroway-lung-cancer-tropion-lung15",
-   "program_url": "https://newscience.ac/programs/datopotamab-deruxtecan-datroway"
+   "program_url": "https://newscience.ac/programs/datopotamab-deruxtecan-datroway",
+   "registry": {
+    "nct": "NCT06417814",
+    "primary_completion": "2027-01-11",
+    "primary_completion_actual": false,
+    "earlier_completion": "2026-06-11",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "enhertu-breast-cancer-destiny-breast09",
+   "nct": "NCT04784715",
    "drug": "Enhertu (trastuzumab deruxtecan)",
    "company": "AstraZeneca",
    "ticker": "AZN",
@@ -1192,10 +1776,20 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/enhertu-breast-cancer-destiny-breast09",
-   "program_url": "https://newscience.ac/programs/enhertu-trastuzumab-deruxtecan"
+   "program_url": "https://newscience.ac/programs/enhertu-trastuzumab-deruxtecan",
+   "registry": {
+    "nct": "NCT04784715",
+    "primary_completion": "2027-05-03",
+    "primary_completion_actual": false,
+    "earlier_completion": "2024-12-30",
+    "earlier_plan_on": "2022-11-02",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "imfinzi-lung-cancer-pacific-9",
+   "nct": "NCT05221840",
    "drug": "Imfinzi (durvalumab) with oleclumab or monalizumab",
    "company": "AstraZeneca",
    "ticker": "AZN",
@@ -1209,10 +1803,20 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/imfinzi-lung-cancer-pacific-9",
-   "program_url": "https://newscience.ac/programs/durvalumab-imfinzi-pacific"
+   "program_url": "https://newscience.ac/programs/durvalumab-imfinzi-pacific",
+   "registry": {
+    "nct": "NCT05221840",
+    "primary_completion": "2027-01-08",
+    "primary_completion_actual": false,
+    "earlier_completion": "2026-05-29",
+    "earlier_plan_on": "2022-11-02",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "laroprovstat-dyslipidaemia-azure-ldl",
+   "nct": "NCT07000123",
    "drug": "laroprovstat",
    "company": "AstraZeneca",
    "ticker": "AZN",
@@ -1226,10 +1830,20 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/laroprovstat-dyslipidaemia-azure-ldl",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07000123",
+    "primary_completion": "2027-01-11",
+    "primary_completion_actual": false,
+    "earlier_completion": "2027-03-26",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": false,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "laroprovstat-hefh-azure-hefh",
+   "nct": "NCT07000136",
    "drug": "laroprovstat",
    "company": "AstraZeneca",
    "ticker": "AZN",
@@ -1243,10 +1857,20 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/laroprovstat-hefh-azure-hefh",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07000136",
+    "primary_completion": "2027-01-04",
+    "primary_completion_actual": false,
+    "earlier_completion": "2027-03-26",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": false,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "laroprovstat-high-ldl-azure-china",
+   "nct": "NCT06834932",
    "drug": "laroprovstat",
    "company": "AstraZeneca",
    "ticker": "AZN",
@@ -1260,7 +1884,16 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/laroprovstat-high-ldl-azure-china",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06834932",
+    "primary_completion": "2027-02-22",
+    "primary_completion_actual": false,
+    "earlier_completion": "2027-06-18",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": false,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "laroprovstat-rosuvastatin-dyslipidaemia-reazure-plus",
@@ -1277,10 +1910,12 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/laroprovstat-rosuvastatin-dyslipidaemia-reazure-plus",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "saphnelo-cutaneous-lupus-lavender",
+   "nct": "NCT06015737",
    "drug": "Saphnelo (anifrolumab)",
    "company": "AstraZeneca",
    "ticker": "AZN",
@@ -1291,13 +1926,29 @@
    "quote": "Phase III | LAVENDER | Data anticipated: H1 2027",
    "source_url": "https://www.astrazeneca.com/content/dam/az/PDF/2026/9mq3/9M-and-Q3-2026-results-clinical-trials-appendix.pdf",
    "announced_on": "2026-10-30",
-   "status": "waiting",
+   "status": "reported",
+   "outcome": {
+    "date": "2026-12-22",
+    "says": "The trial reached its main goal: under-the-skin Saphnelo cleared at least 70% of the skin disease in more people than a placebo did after 24 weeks.",
+    "quote": "SAPHNELO LAVENDER Phase III trial met primary endpoint and all key secondary endpoints with statistically significant and highly clinically meaningful results in cutaneous lupus erythematosus",
+    "source_url": "https://www.businesswire.com/news/home/20261222299420/en/SAPHNELO-LAVENDER-Phase-III-trial-met-primary-endpoint-and-all-key-secondary-endpoints-with-statistically-significant-and-highly-clinically-meaningful-results-in-cutaneous-lupus-erythematosus"
+   },
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/saphnelo-cutaneous-lupus-lavender",
-   "program_url": "https://newscience.ac/programs/anifrolumab-saphnelo"
+   "program_url": "https://newscience.ac/programs/anifrolumab-saphnelo",
+   "registry": {
+    "nct": "NCT06015737",
+    "primary_completion": "2026-11-02",
+    "primary_completion_actual": true,
+    "earlier_completion": "2027-12-29",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": false,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "saphnelo-lupus-nephritis-iris",
+   "nct": "NCT05138133",
    "drug": "Saphnelo (anifrolumab)",
    "company": "AstraZeneca",
    "ticker": "AZN",
@@ -1311,10 +1962,20 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/saphnelo-lupus-nephritis-iris",
-   "program_url": "https://newscience.ac/programs/anifrolumab-saphnelo"
+   "program_url": "https://newscience.ac/programs/anifrolumab-saphnelo",
+   "registry": {
+    "nct": "NCT05138133",
+    "primary_completion": "2027-02-23",
+    "primary_completion_actual": false,
+    "earlier_completion": "2025-10-28",
+    "earlier_plan_on": "2022-11-02",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "saphnelo-systemic-sclerosis-daisy",
+   "nct": "NCT05925803",
    "drug": "Saphnelo (anifrolumab)",
    "company": "AstraZeneca",
    "ticker": "AZN",
@@ -1328,10 +1989,20 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/saphnelo-systemic-sclerosis-daisy",
-   "program_url": "https://newscience.ac/programs/anifrolumab-saphnelo"
+   "program_url": "https://newscience.ac/programs/anifrolumab-saphnelo",
+   "registry": {
+    "nct": "NCT05925803",
+    "primary_completion": "2027-01-06",
+    "primary_completion_actual": false,
+    "earlier_completion": "2026-10-09",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "sonesitatug-vedotin-solid-tumours-clarity-pantumour01",
+   "nct": "NCT06219941",
    "drug": "sonesitatug vedotin",
    "company": "AstraZeneca",
    "ticker": "AZN",
@@ -1345,10 +2016,20 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/sonesitatug-vedotin-solid-tumours-clarity-pantumour01",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06219941",
+    "primary_completion": "2026-11-17",
+    "primary_completion_actual": false,
+    "earlier_completion": "2025-12-30",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "volrustomig-colorectal-cancer-cantor",
+   "nct": "NCT06792695",
    "drug": "volrustomig with FOLFIRI and bevacizumab",
    "company": "AstraZeneca",
    "ticker": "AZN",
@@ -1362,10 +2043,20 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/volrustomig-colorectal-cancer-cantor",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06792695",
+    "primary_completion": "2027-06-30",
+    "primary_completion_actual": false,
+    "earlier_completion": "2027-03-24",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "zibotentan-dapagliflozin-ckd-zenith-high-proteinuria",
+   "nct": "NCT06087835",
    "drug": "zibotentan/dapagliflozin",
    "company": "AstraZeneca",
    "ticker": "AZN",
@@ -1379,10 +2070,47 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/zibotentan-dapagliflozin-ckd-zenith-high-proteinuria",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06087835",
+    "primary_completion": "2027-02-18",
+    "primary_completion_actual": false,
+    "earlier_completion": "2027-01-22",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": false,
+    "checked_on": "2026-12-27"
+   }
+  },
+  {
+   "slug": "felzartamab-kidney-transplant-rejection-transcend",
+   "nct": "NCT06685757",
+   "drug": "felzartamab",
+   "company": "Biogen",
+   "ticker": "BIIB",
+   "for": "antibody-mediated rejection of a kidney transplant",
+   "trial": "TRANSCEND",
+   "phase": "3",
+   "pivotal": true,
+   "quote": "Data from the TRANSCEND study is expected in H1 2027.",
+   "source_url": "https://mfn.se/all/a/biogen-inc/biogen-to-present-new-data-across-nephrology-portfolio-including-long-term-empaveli-r-pegcetacoplan-phase-3-results-at-american-society-of-nephrology-asn-kidney-week-77f32d52",
+   "announced_on": "2026-10-19",
+   "status": "waiting",
+   "expected": "in the first half of 2027",
+   "url": "https://newscience.ac/expected-trial-results/felzartamab-kidney-transplant-rejection-transcend",
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06685757",
+    "primary_completion": "2026-11-04",
+    "primary_completion_actual": true,
+    "earlier_completion": "2026-12-01",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": false,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "hrs-1893-ohcm-study-301",
+   "nct": "NCT07021976",
    "drug": "HRS-1893",
    "company": "Braveheart Bio",
    "ticker": "BRVE",
@@ -1396,10 +2124,20 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/hrs-1893-ohcm-study-301",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07021976",
+    "primary_completion": "2026-09",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "descartes-08-myositis-triton",
+   "nct": "NCT07391605",
    "drug": "Descartes-08",
    "company": "Cartesian Therapeutics",
    "ticker": "RNAC",
@@ -1413,10 +2151,20 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/descartes-08-myositis-triton",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07391605",
+    "primary_completion": "2027-11",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "clym116-iga-nephropathy",
+   "analysis": "Initial data",
    "drug": "CLYM116",
    "company": "Climb Bio",
    "ticker": "CLYM",
@@ -1430,10 +2178,12 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/clym116-iga-nephropathy",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "casdozokitug-liver-cancer",
+   "nct": "NCT06679985",
    "drug": "casdozokitug",
    "company": "Coherus Oncology",
    "ticker": "CHRS",
@@ -1447,7 +2197,16 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/casdozokitug-liver-cancer",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06679985",
+    "primary_completion": "2027-09",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "dnl151-parkinsons-beacon",
@@ -1464,10 +2223,12 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/dnl151-parkinsons-beacon",
-   "program_url": "https://newscience.ac/programs/biib122-dnl151-luma"
+   "program_url": "https://newscience.ac/programs/biib122-dnl151-luma",
+   "registry": null
   },
   {
    "slug": "disc-3405-polycythemia-vera-restore-pv",
+   "nct": "NCT06985147",
    "drug": "DISC-3405",
    "company": "Disc Medicine",
    "ticker": "IRON",
@@ -1481,10 +2242,21 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/disc-3405-polycythemia-vera-restore-pv",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06985147",
+    "primary_completion": "2027-07",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "eik1001-melanoma-teluride-006",
+   "analysis": "Interim analysis to decide on Phase 3",
+   "nct": "NCT06697301",
    "drug": "EIK1001",
    "company": "Eikon Therapeutics",
    "ticker": "EIKN",
@@ -1498,7 +2270,16 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/eik1001-melanoma-teluride-006",
-   "program_url": "https://newscience.ac/programs/eik1001"
+   "program_url": "https://newscience.ac/programs/eik1001",
+   "registry": {
+    "nct": "NCT06697301",
+    "primary_completion": "2035-12",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "arexvy-rsv-adults-18-59-china",
@@ -1515,7 +2296,8 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/arexvy-rsv-adults-18-59-china",
-   "program_url": "https://newscience.ac/programs/arexvy-rsvpref3-gsk"
+   "program_url": "https://newscience.ac/programs/arexvy-rsvpref3-gsk",
+   "registry": null
   },
   {
    "slug": "gsk4178116-chickenpox-vaccine",
@@ -1532,10 +2314,12 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/gsk4178116-chickenpox-vaccine",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "triesence-cataract-surgery",
+   "nct": "NCT07832552",
    "drug": "TRIESENCE",
    "company": "Harrow",
    "ticker": "HROW",
@@ -1549,10 +2333,20 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/triesence-cataract-surgery",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07832552",
+    "primary_completion": "2026-12",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "anzu-cel-melanoma-suprame",
+   "nct": "NCT06743126",
    "drug": "anzu-cel (IMA203)",
    "company": "Immatics",
    "ticker": "IMTX",
@@ -1566,10 +2360,21 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/anzu-cel-melanoma-suprame",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06743126",
+    "primary_completion": "2028-01",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "ikt-001-pulmonary-arterial-hypertension-improve-pah",
+   "analysis": "Interim safety analysis of Part A",
+   "nct": "NCT07365332",
    "drug": "IKT-001",
    "company": "Inhibikase Therapeutics",
    "ticker": "IKT",
@@ -1583,10 +2388,21 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/ikt-001-pulmonary-arterial-hypertension-improve-pah",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07365332",
+    "primary_completion": "2029-06",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "rinvatercept-duchenne",
+   "analysis": "Initial data",
+   "nct": "NCT07704099",
    "drug": "Rinvatercept",
    "company": "Keros Therapeutics",
    "ticker": "KROS",
@@ -1600,10 +2416,20 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/rinvatercept-duchenne",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07704099",
+    "primary_completion": "2028-08-26",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "lb-102-schizophrenia-nova-2",
+   "nct": "NCT07363577",
    "drug": "LB-102",
    "company": "LB Pharmaceuticals",
    "ticker": "LBRX",
@@ -1617,7 +2443,16 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/lb-102-schizophrenia-nova-2",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07363577",
+    "primary_completion": "2027-06",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "cagrisema-obesity-redefine-11",
@@ -1634,10 +2469,12 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/cagrisema-obesity-redefine-11",
-   "program_url": "https://newscience.ac/programs/cagrisema-redefine1"
+   "program_url": "https://newscience.ac/programs/cagrisema-redefine1",
+   "registry": null
   },
   {
    "slug": "ziltivekimab-heart-attack-artemis",
+   "nct": "NCT06118281",
    "drug": "Ziltivekimab",
    "company": "Novo Nordisk",
    "ticker": "NVO",
@@ -1651,10 +2488,21 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/ziltivekimab-heart-attack-artemis",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06118281",
+    "primary_completion": "2027-01-29",
+    "primary_completion_actual": false,
+    "earlier_completion": "2026-09-03",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "pgn-edodm1-myotonic-dystrophy-freedom2",
+   "analysis": "Results for the 12.5 mg/kg group",
+   "nct": "NCT06667453",
    "drug": "PGN-EDODM1",
    "company": "PepGen",
    "ticker": "PEPG",
@@ -1668,10 +2516,20 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/pgn-edodm1-myotonic-dystrophy-freedom2",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06667453",
+    "primary_completion": "2028-01",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "moponetug-early-alzheimers-targettau-1",
+   "nct": "NCT06268886",
    "drug": "moponetug",
    "company": "Prothena",
    "ticker": "PRTA",
@@ -1685,10 +2543,21 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/moponetug-early-alzheimers-targettau-1",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06268886",
+    "primary_completion": "2026-12-17",
+    "primary_completion_actual": false,
+    "earlier_completion": "2027-04-12",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": false,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "rtn-001-resistant-hypertension",
+   "analysis": "Initial data",
+   "nct": "NCT07142356",
    "drug": "RTN-001",
    "company": "Retension Pharmaceuticals",
    "ticker": "RTSN",
@@ -1702,10 +2571,20 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/rtn-001-resistant-hypertension",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07142356",
+    "primary_completion": "2027-03",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "glyphallo-depression-buoy-1",
+   "nct": "NCT07065240",
    "drug": "GlyphAllo",
    "company": "Seaport Therapeutics",
    "ticker": "SPTX",
@@ -1719,10 +2598,21 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/glyphallo-depression-buoy-1",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07065240",
+    "primary_completion": "2027-03",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "ivonescimab-squamous-lung-harmoni-3",
+   "analysis": "Interim overall survival analysis",
+   "nct": "NCT05899608",
    "drug": "ivonescimab",
    "company": "Summit Therapeutics",
    "ticker": "SMMT",
@@ -1736,10 +2626,20 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/ivonescimab-squamous-lung-harmoni-3",
-   "program_url": "https://newscience.ac/programs/ivonescimab-ak112-harmoni2"
+   "program_url": "https://newscience.ac/programs/ivonescimab-ak112-harmoni2",
+   "registry": {
+    "nct": "NCT05899608",
+    "primary_completion": "2028-12-31",
+    "primary_completion_actual": false,
+    "earlier_completion": "2027-12-31",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "tp-04-ocular-rosacea-kore",
+   "nct": "NCT07443202",
    "drug": "TP-04",
    "company": "Tarsus",
    "ticker": "TARS",
@@ -1753,10 +2653,20 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/tp-04-ocular-rosacea-kore",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07443202",
+    "primary_completion": "2026-12-31",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "tp-05-lyme-disease-calliope",
+   "nct": "NCT07562087",
    "drug": "TP-05",
    "company": "Tarsus",
    "ticker": "TARS",
@@ -1770,10 +2680,21 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/tp-05-lyme-disease-calliope",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07562087",
+    "primary_completion": "2027-10",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "tsha-102-rett-reveal",
+   "analysis": "Six-month interim analysis",
+   "nct": "NCT05606614",
    "drug": "TSHA-102",
    "company": "Taysha Gene Therapies",
    "ticker": "TSHA",
@@ -1787,7 +2708,16 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/tsha-102-rett-reveal",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT05606614",
+    "primary_completion": "2031-06",
+    "primary_completion_actual": false,
+    "earlier_completion": "2028-11-02",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "tlx597-tx-prostate-cancer-optimal-psma",
@@ -1804,10 +2734,12 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/tlx597-tx-prostate-cancer-optimal-psma",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "dtx301-otc-deficiency",
+   "nct": "NCT05345171",
    "drug": "DTX301",
    "company": "Ultragenyx",
    "ticker": "RARE",
@@ -1821,7 +2753,16 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/dtx301-otc-deficiency",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT05345171",
+    "primary_completion": "2027-09",
+    "primary_completion_actual": false,
+    "earlier_completion": "2024-12-31",
+    "earlier_plan_on": "2022-11-02",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "vax-31-adult-opus-2",
@@ -1838,7 +2779,8 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/vax-31-adult-opus-2",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "vax-31-adult-opus-3",
@@ -1855,10 +2797,12 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/vax-31-adult-opus-3",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "vdphl01-female-hair-loss-306",
+   "nct": "NCT07146022",
    "drug": "VDPHL01",
    "company": "Veradermics",
    "ticker": "MANE",
@@ -1872,10 +2816,20 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/vdphl01-female-hair-loss-306",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07146022",
+    "primary_completion": "2027-06",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "povetacicept-myasthenia-gravis",
+   "nct": "NCT07501702",
    "drug": "povetacicept",
    "company": "Vertex",
    "ticker": "VRTX",
@@ -1889,10 +2843,20 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/povetacicept-myasthenia-gravis",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07501702",
+    "primary_completion": "2029-03-02",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "telitacicept-myasthenia-upstream-mg",
+   "nct": "NCT06456580",
    "drug": "telitacicept",
    "company": "Vor Bio",
    "ticker": "VOR",
@@ -1906,10 +2870,20 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/telitacicept-myasthenia-upstream-mg",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06456580",
+    "primary_completion": "2027-03",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "zocilurtatug-pelitecan-epnec",
+   "analysis": "Results from the expansion group",
    "drug": "zocilurtatug pelitecan",
    "company": "Zai Lab",
    "ticker": "ZLAB",
@@ -1923,10 +2897,12 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/zocilurtatug-pelitecan-epnec",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "azenosertib-ovarian-denali",
+   "nct": "NCT05128825",
    "drug": "azenosertib",
    "company": "Zentalis",
    "ticker": "ZNTL",
@@ -1940,10 +2916,20 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/azenosertib-ovarian-denali",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT05128825",
+    "primary_completion": "2026-12-01",
+    "primary_completion_actual": false,
+    "earlier_completion": "2025-04-30",
+    "earlier_plan_on": "2022-11-02",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "tibulizumab-systemic-sclerosis-tibusure",
+   "nct": "NCT06843239",
    "drug": "tibulizumab",
    "company": "Zura Bio",
    "ticker": "ZURA",
@@ -1957,10 +2943,20 @@
    "status": "waiting",
    "expected": "in the first half of 2027",
    "url": "https://newscience.ac/expected-trial-results/tibulizumab-systemic-sclerosis-tibusure",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06843239",
+    "primary_completion": "2027-05",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "obefazimod-crohns-enhance-cd",
+   "nct": "NCT06456593",
    "drug": "obefazimod",
    "company": "Abivax",
    "ticker": "ABVX",
@@ -1974,7 +2970,16 @@
    "status": "waiting",
    "expected": "in the middle of 2027",
    "url": "https://newscience.ac/expected-trial-results/obefazimod-crohns-enhance-cd",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06456593",
+    "primary_completion": "2026-12",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "agazisiran-iga-nephropathy",
@@ -1991,10 +2996,12 @@
    "status": "waiting",
    "expected": "in the middle of 2027",
    "url": "https://newscience.ac/expected-trial-results/agazisiran-iga-nephropathy",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "alto-100-bipolar-depression",
+   "nct": "NCT06656416",
    "drug": "ALTO-100",
    "company": "Alto Neuroscience",
    "ticker": "ANRO",
@@ -2008,10 +3015,21 @@
    "status": "waiting",
    "expected": "in the middle of 2027",
    "url": "https://newscience.ac/expected-trial-results/alto-100-bipolar-depression",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06656416",
+    "primary_completion": "2027-09",
+    "primary_completion_actual": false,
+    "earlier_completion": "2026-08-14",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "ficerafusp-alfa-head-neck-fortifi-hn01",
+   "analysis": "Interim analysis",
+   "nct": "NCT06788990",
    "drug": "ficerafusp alfa",
    "company": "Bicara Therapeutics",
    "ticker": "BCAX",
@@ -2025,7 +3043,16 @@
    "status": "waiting",
    "expected": "in the middle of 2027",
    "url": "https://newscience.ac/expected-trial-results/ficerafusp-alfa-head-neck-fortifi-hn01",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06788990",
+    "primary_completion": "2028-04",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "reyobiq-glioblastoma-respect-gbm",
@@ -2042,10 +3069,12 @@
    "status": "waiting",
    "expected": "in the middle of 2027",
    "url": "https://newscience.ac/expected-trial-results/reyobiq-glioblastoma-respect-gbm",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "cr-001-sac-tmt-lung-cancer",
+   "analysis": "Initial data",
    "drug": "CR-001",
    "company": "Crescent Biopharma",
    "ticker": "CBIO",
@@ -2059,10 +3088,12 @@
    "status": "waiting",
    "expected": "in the middle of 2027",
    "url": "https://newscience.ac/expected-trial-results/cr-001-sac-tmt-lung-cancer",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "ovaprene-contraception",
+   "nct": "NCT06127199",
    "drug": "Ovaprene",
    "company": "Daré Bioscience",
    "ticker": "DARE",
@@ -2076,10 +3107,12 @@
    "status": "waiting",
    "expected": "in the middle of 2027",
    "url": "https://newscience.ac/expected-trial-results/ovaprene-contraception",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "exaluren-alport-exact",
+   "nct": "NCT07523581",
    "drug": "exaluren",
    "company": "Eloxx Pharmaceuticals",
    "ticker": "ELOX",
@@ -2093,7 +3126,16 @@
    "status": "waiting",
    "expected": "in the middle of 2027",
    "url": "https://newscience.ac/expected-trial-results/exaluren-alport-exact",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07523581",
+    "primary_completion": "2027-06-30",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "nitazoxanide-liver-failure",
@@ -2110,10 +3152,12 @@
    "status": "waiting",
    "expected": "in the middle of 2027",
    "url": "https://newscience.ac/expected-trial-results/nitazoxanide-liver-failure",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "epx-100-dravet-argus",
+   "nct": "NCT04462770",
    "drug": "EPX-100",
    "company": "Harmony Biosciences",
    "ticker": "HRMY",
@@ -2127,7 +3171,16 @@
    "status": "waiting",
    "expected": "in the middle of 2027",
    "url": "https://newscience.ac/expected-trial-results/epx-100-dravet-argus",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT04462770",
+    "primary_completion": "2027-04",
+    "primary_completion_actual": false,
+    "earlier_completion": "2024-12-31",
+    "earlier_plan_on": "2022-11-02",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "epx-100-lennox-gastaut-lighthouse",
@@ -2144,10 +3197,12 @@
    "status": "waiting",
    "expected": "in the middle of 2027",
    "url": "https://newscience.ac/expected-trial-results/epx-100-lennox-gastaut-lighthouse",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "nxc-201-al-amyloidosis-nexicart-2",
+   "nct": "NCT06097832",
    "drug": "NXC-201",
    "company": "Immix Biopharma",
    "ticker": "IMMX",
@@ -2161,7 +3216,16 @@
    "status": "waiting",
    "expected": "in the middle of 2027",
    "url": "https://newscience.ac/expected-trial-results/nxc-201-al-amyloidosis-nexicart-2",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06097832",
+    "primary_completion": "2026-12",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "imvt-1402-graves-forward-ii",
@@ -2178,10 +3242,13 @@
    "status": "waiting",
    "expected": "in the middle of 2027",
    "url": "https://newscience.ac/expected-trial-results/imvt-1402-graves-forward-ii",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "ordastobart-head-and-neck-cancer-hexagon",
+   "analysis": "First results from the Phase 2 expansion",
+   "nct": "NCT06295731",
    "drug": "ordastobart (INBRX-106)",
    "company": "Inhibrx",
    "ticker": "INBX",
@@ -2195,10 +3262,20 @@
    "status": "waiting",
    "expected": "in the middle of 2027",
    "url": "https://newscience.ac/expected-trial-results/ordastobart-head-and-neck-cancer-hexagon",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06295731",
+    "primary_completion": "2029-12",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "ribupatide-injection-obesity-phase-2b",
+   "nct": "NCT07458269",
    "drug": "ribupatide (KAI-9531)",
    "company": "Kailera Therapeutics",
    "ticker": "KLRA",
@@ -2212,10 +3289,20 @@
    "status": "waiting",
    "expected": "in the middle of 2027",
    "url": "https://newscience.ac/expected-trial-results/ribupatide-injection-obesity-phase-2b",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07458269",
+    "primary_completion": "2027-05",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "safiglipron-obesity",
+   "nct": "NCT07497880",
    "drug": "Safiglipron (KAI-7535)",
    "company": "Kailera Therapeutics",
    "ticker": "KLRA",
@@ -2229,7 +3316,16 @@
    "status": "waiting",
    "expected": "in the middle of 2027",
    "url": "https://newscience.ac/expected-trial-results/safiglipron-obesity",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07497880",
+    "primary_completion": "2027-07-07",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "ronde-cel-large-b-cell-lymphoma-pinnacle",
@@ -2246,10 +3342,13 @@
    "status": "waiting",
    "expected": "in the middle of 2027",
    "url": "https://newscience.ac/expected-trial-results/ronde-cel-large-b-cell-lymphoma-pinnacle",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "iv-choline-intestinal-failure-thrive-3",
+   "analysis": "Dose confirmation results",
+   "nct": "NCT06910943",
    "drug": "IV Choline Chloride",
    "company": "Protara Therapeutics",
    "ticker": "TARA",
@@ -2263,7 +3362,16 @@
    "status": "waiting",
    "expected": "in the middle of 2027",
    "url": "https://newscience.ac/expected-trial-results/iv-choline-intestinal-failure-thrive-3",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06910943",
+    "primary_completion": "2028-03",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "vaxart-oral-covid-19",
@@ -2280,10 +3388,13 @@
    "status": "waiting",
    "expected": "in the middle of 2027",
    "url": "https://newscience.ac/expected-trial-results/vaxart-oral-covid-19",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "avutometinib-defactinib-lgsoc-ramp-301",
+   "analysis": "Primary outcome",
+   "nct": "NCT06072781",
    "drug": "avutometinib plus defactinib",
    "company": "Verastem Oncology",
    "ticker": "VSTM",
@@ -2297,10 +3408,20 @@
    "status": "waiting",
    "expected": "in the middle of 2027",
    "url": "https://newscience.ac/expected-trial-results/avutometinib-defactinib-lgsoc-ramp-301",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06072781",
+    "primary_completion": "2028-10-15",
+    "primary_completion_actual": false,
+    "earlier_completion": "2028-10-15",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": false,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "ycanth-common-warts-cove-3",
+   "nct": "NCT07637734",
    "drug": "YCANTH",
    "company": "Verrica Pharmaceuticals",
    "ticker": "VRCA",
@@ -2314,7 +3435,16 @@
    "status": "waiting",
    "expected": "in the middle of 2027",
    "url": "https://newscience.ac/expected-trial-results/ycanth-common-warts-cove-3",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07637734",
+    "primary_completion": "2027-05",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "suzetrigine-diabetic-neuropathy",
@@ -2331,10 +3461,12 @@
    "status": "waiting",
    "expected": "in the middle of 2027",
    "url": "https://newscience.ac/expected-trial-results/suzetrigine-diabetic-neuropathy",
-   "program_url": "https://newscience.ac/programs/suzetrigine-journavx"
+   "program_url": "https://newscience.ac/programs/suzetrigine-journavx",
+   "registry": null
   },
   {
    "slug": "vx-993-diabetic-neuropathy",
+   "nct": "NCT06619860",
    "drug": "VX-993",
    "company": "Vertex",
    "ticker": "VRTX",
@@ -2348,10 +3480,20 @@
    "status": "waiting",
    "expected": "in the middle of 2027",
    "url": "https://newscience.ac/expected-trial-results/vx-993-diabetic-neuropathy",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06619860",
+    "primary_completion": "2027-03-25",
+    "primary_completion_actual": false,
+    "earlier_completion": "2026-04-30",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "buloxibutid-ipf-aspire",
+   "nct": "NCT06588686",
    "drug": "buloxibutid",
    "company": "Vicore Pharma",
    "ticker": "VCRE",
@@ -2365,10 +3507,20 @@
    "status": "waiting",
    "expected": "in the middle of 2027",
    "url": "https://newscience.ac/expected-trial-results/buloxibutid-ipf-aspire",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06588686",
+    "primary_completion": "2027-05",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "cadisegliatin-type-1-diabetes-catt1",
+   "nct": "NCT06334133",
    "drug": "cadisegliatin",
    "company": "vTv Therapeutics",
    "ticker": "VTVT",
@@ -2382,10 +3534,20 @@
    "status": "waiting",
    "expected": "in the middle of 2027",
    "url": "https://newscience.ac/expected-trial-results/cadisegliatin-type-1-diabetes-catt1",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06334133",
+    "primary_completion": "2027-04",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "pevifoscorvir-hepatitis-b",
+   "nct": "NCT06963710",
    "drug": "pevifoscorvir sodium",
    "company": "Aligos Therapeutics",
    "ticker": "ALGS",
@@ -2399,10 +3561,20 @@
    "status": "waiting",
    "expected": "in the third quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/pevifoscorvir-hepatitis-b",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06963710",
+    "primary_completion": "2027-03",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "vonaprument-geographic-atrophy-archer-ii",
+   "nct": "NCT06510816",
    "drug": "vonaprument",
    "company": "Annexon",
    "ticker": "ANNX",
@@ -2416,10 +3588,20 @@
    "status": "waiting",
    "expected": "in the third quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/vonaprument-geographic-atrophy-archer-ii",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06510816",
+    "primary_completion": "2027-07-31",
+    "primary_completion_actual": false,
+    "earlier_completion": "2026-10-31",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "transcon-cnp-infants-achondroplasia-reachin",
+   "nct": "NCT06079398",
    "drug": "navepegritide (TransCon CNP)",
    "company": "Ascendis Pharma",
    "ticker": "ASND",
@@ -2433,10 +3615,20 @@
    "status": "waiting",
    "expected": "in the third quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/transcon-cnp-infants-achondroplasia-reachin",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06079398",
+    "primary_completion": "2027-12",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "navenibart-hereditary-angioedema-alpha-orbit",
+   "nct": "NCT06842823",
    "drug": "navenibart",
    "company": "BioCryst",
    "ticker": "BCRX",
@@ -2450,10 +3642,20 @@
    "status": "waiting",
    "expected": "in the third quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/navenibart-hereditary-angioedema-alpha-orbit",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06842823",
+    "primary_completion": "2026-12",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "evenamide-schizophrenia-enigma-trs-2",
+   "nct": "NCT07184619",
    "drug": "evenamide",
    "company": "Newron",
    "ticker": null,
@@ -2467,10 +3669,20 @@
    "status": "waiting",
    "expected": "in the third quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/evenamide-schizophrenia-enigma-trs-2",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07184619",
+    "primary_completion": "2027-03-31",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "lti-03-pulmonary-fibrosis-renew",
+   "nct": "NCT06968845",
    "drug": "LTI-03",
    "company": "Rein Therapeutics",
    "ticker": "RNTX",
@@ -2484,10 +3696,20 @@
    "status": "waiting",
    "expected": "in the third quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/lti-03-pulmonary-fibrosis-renew",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06968845",
+    "primary_completion": "2027-09-30",
+    "primary_completion_actual": false,
+    "earlier_completion": "2027-05-28",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "spy-combinations-colitis-skyline",
+   "nct": "NCT07012395",
    "drug": "SPY120, SPY130, and SPY230",
    "company": "Spyre Therapeutics",
    "ticker": "SYRE",
@@ -2501,10 +3723,20 @@
    "status": "waiting",
    "expected": "in the third quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/spy-combinations-colitis-skyline",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07012395",
+    "primary_completion": "2027-06",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "zorevunersen-dravet-emperor",
+   "nct": "NCT06872125",
    "drug": "zorevunersen",
    "company": "Stoke Therapeutics",
    "ticker": "STOK",
@@ -2518,10 +3750,21 @@
    "status": "waiting",
    "expected": "in the third quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/zorevunersen-dravet-emperor",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06872125",
+    "primary_completion": "2027-03",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "vcn-01-pancreatic-virage2",
+   "analysis": "First measurements of drug effects and safety",
+   "nct": "NCT07701486",
    "drug": "VCN-01",
    "company": "Theriva Biologics",
    "ticker": "TOVX",
@@ -2535,10 +3778,20 @@
    "status": "waiting",
    "expected": "in the third quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/vcn-01-pancreatic-virage2",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07701486",
+    "primary_completion": "2027-08-01",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "4d-150-wet-amd-4front-2",
+   "nct": "NCT07064759",
    "drug": "4D-150",
    "company": "4D Molecular Therapeutics",
    "ticker": "FDMT",
@@ -2552,10 +3805,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/4d-150-wet-amd-4front-2",
-   "program_url": "https://newscience.ac/programs/4d-150-wet-amd"
+   "program_url": "https://newscience.ac/programs/4d-150-wet-amd",
+   "registry": {
+    "nct": "NCT07064759",
+    "primary_completion": "2027-11",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "acp-211-major-depression",
+   "nct": "NCT07284667",
    "drug": "ACP-211",
    "company": "Acadia Pharmaceuticals",
    "ticker": "ACAD",
@@ -2569,7 +3832,16 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/acp-211-major-depression",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07284667",
+    "primary_completion": "2027-08",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "agazisiran-c3-glomerulopathy",
@@ -2586,7 +3858,8 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/agazisiran-c3-glomerulopathy",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "agazisiran-pnh",
@@ -2603,10 +3876,12 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/agazisiran-pnh",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "onvuzosiran-hae-stop-hae",
+   "nct": "NCT06960213",
    "drug": "Onvuzosiran",
    "company": "ADARx",
    "ticker": "ADRX",
@@ -2620,10 +3895,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/onvuzosiran-hae-stop-hae",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06960213",
+    "primary_completion": "2027-11-30",
+    "primary_completion_actual": false,
+    "earlier_completion": "2026-12-31",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "pemvidutide-alcohol-liver-restore",
+   "nct": "NCT07009860",
    "drug": "pemvidutide",
    "company": "Altimmune",
    "ticker": "ALT",
@@ -2637,10 +3922,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/pemvidutide-alcohol-liver-restore",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07009860",
+    "primary_completion": "2027-09-30",
+    "primary_completion_actual": false,
+    "earlier_completion": "2027-03-31",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "alto-207-depression-pace-1",
+   "nct": "NCT07553637",
    "drug": "ALTO-207",
    "company": "Alto Neuroscience",
    "ticker": "ANRO",
@@ -2654,10 +3949,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/alto-207-depression-pace-1",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07553637",
+    "primary_completion": "2027-11",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "evorpacept-breast-cancer-aspen-09",
+   "nct": "NCT07007559",
    "drug": "evorpacept",
    "company": "ALX Oncology",
    "ticker": "ALXO",
@@ -2671,7 +3976,16 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/evorpacept-breast-cancer-aspen-09",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07007559",
+    "primary_completion": "2027-12",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "arct-2601-otc-deficiency",
@@ -2688,10 +4002,12 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/arct-2601-otc-deficiency",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "tenapanor-constipation-accel",
+   "nct": "NCT07382167",
    "drug": "tenapanor",
    "company": "Ardelyx",
    "ticker": "ARDX",
@@ -2705,10 +4021,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/tenapanor-constipation-accel",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07382167",
+    "primary_completion": "2027-02-26",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "empasiprubart-cidp-emnergize",
+   "nct": "NCT07091630",
    "drug": "empasiprubart",
    "company": "argenx",
    "ticker": "ARGX",
@@ -2722,10 +4048,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/empasiprubart-cidp-emnergize",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07091630",
+    "primary_completion": "2027-10-07",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "empasiprubart-cidp-emvigorate",
+   "nct": "NCT06920004",
    "drug": "empasiprubart",
    "company": "argenx",
    "ticker": "ARGX",
@@ -2739,10 +4075,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/empasiprubart-cidp-emvigorate",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06920004",
+    "primary_completion": "2027-09",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "airsupra-adolescent-asthma-acadia",
+   "nct": "NCT06307665",
    "drug": "Airsupra (albuterol and budesonide)",
    "company": "AstraZeneca",
    "ticker": "AZN",
@@ -2756,10 +4102,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/airsupra-adolescent-asthma-acadia",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06307665",
+    "primary_completion": "2027-10-13",
+    "primary_completion_actual": false,
+    "earlier_completion": "2027-10-13",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": false,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "airsupra-asthma-baiyun",
+   "nct": "NCT06471257",
    "drug": "Airsupra (albuterol and budesonide)",
    "company": "AstraZeneca",
    "ticker": "AZN",
@@ -2773,10 +4129,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/airsupra-asthma-baiyun",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06471257",
+    "primary_completion": "2027-10-04",
+    "primary_completion_actual": false,
+    "earlier_completion": "2026-10-30",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "alxn1920-membranous-nephropathy-autumn",
+   "nct": "NCT07157787",
    "drug": "ALXN1920",
    "company": "AstraZeneca",
    "ticker": "AZN",
@@ -2790,10 +4156,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/alxn1920-membranous-nephropathy-autumn",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07157787",
+    "primary_completion": "2027-07-02",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "azd1163-rheumatoid-arthritis-launchpad-ra",
+   "nct": "NCT07276581",
    "drug": "AZD1163",
    "company": "AstraZeneca",
    "ticker": "AZN",
@@ -2807,10 +4183,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/azd1163-rheumatoid-arthritis-launchpad-ra",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07276581",
+    "primary_completion": "2027-11-12",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "azd2389-liver-fibrosis-bravo",
+   "nct": "NCT07610837",
    "drug": "AZD2389",
    "company": "AstraZeneca",
    "ticker": "AZN",
@@ -2824,10 +4210,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/azd2389-liver-fibrosis-bravo",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07610837",
+    "primary_completion": "2027-08-14",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "baxfendy-primary-aldosteronism-baxpa",
+   "nct": "NCT07007793",
    "drug": "Baxfendy (baxdrostat)",
    "company": "AstraZeneca",
    "ticker": "AZN",
@@ -2841,10 +4237,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/baxfendy-primary-aldosteronism-baxpa",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07007793",
+    "primary_completion": "2027-07-27",
+    "primary_completion_actual": false,
+    "earlier_completion": "2028-02-18",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": false,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "cevolisiran-kidney-transplant-rejection-concord",
+   "nct": "NCT06744647",
    "drug": "cevolisiran",
    "company": "AstraZeneca",
    "ticker": "AZN",
@@ -2858,10 +4264,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/cevolisiran-kidney-transplant-rejection-concord",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06744647",
+    "primary_completion": "2027-10-11",
+    "primary_completion_actual": false,
+    "earlier_completion": "2027-04-06",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "datroway-breast-cancer-tropion-breast03",
+   "nct": "NCT05629585",
    "drug": "Datroway (datopotamab deruxtecan) with or without Imfinzi (durvalumab)",
    "company": "AstraZeneca",
    "ticker": "AZN",
@@ -2875,10 +4291,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/datroway-breast-cancer-tropion-breast03",
-   "program_url": "https://newscience.ac/programs/datopotamab-deruxtecan-datroway"
+   "program_url": "https://newscience.ac/programs/datopotamab-deruxtecan-datroway",
+   "registry": {
+    "nct": "NCT05629585",
+    "primary_completion": "2027-09-01",
+    "primary_completion_actual": false,
+    "earlier_completion": "2027-09-20",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": false,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "datroway-breast-cancer-tropion-breast05",
+   "nct": "NCT06103864",
    "drug": "Datroway (datopotamab deruxtecan) with or without Imfinzi (durvalumab)",
    "company": "AstraZeneca",
    "ticker": "AZN",
@@ -2892,10 +4318,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/datroway-breast-cancer-tropion-breast05",
-   "program_url": "https://newscience.ac/programs/datopotamab-deruxtecan-datroway"
+   "program_url": "https://newscience.ac/programs/datopotamab-deruxtecan-datroway",
+   "registry": {
+    "nct": "NCT06103864",
+    "primary_completion": "2027-07-28",
+    "primary_completion_actual": false,
+    "earlier_completion": "2026-12-01",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "datroway-solid-tumours-tropion-pantumor03",
+   "nct": "NCT05489211",
    "drug": "Datroway (datopotamab deruxtecan)",
    "company": "AstraZeneca",
    "ticker": "AZN",
@@ -2909,10 +4345,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/datroway-solid-tumours-tropion-pantumor03",
-   "program_url": "https://newscience.ac/programs/datopotamab-deruxtecan-datroway"
+   "program_url": "https://newscience.ac/programs/datopotamab-deruxtecan-datroway",
+   "registry": {
+    "nct": "NCT05489211",
+    "primary_completion": "2027-12-31",
+    "primary_completion_actual": false,
+    "earlier_completion": "2025-05-02",
+    "earlier_plan_on": "2022-11-02",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "etcamah-breast-cancer-cambria-1",
+   "nct": "NCT05774951",
    "drug": "Etcamah (camizestrant)",
    "company": "AstraZeneca",
    "ticker": "AZN",
@@ -2926,10 +4372,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/etcamah-breast-cancer-cambria-1",
-   "program_url": "https://newscience.ac/programs/camizestrant-serena6-esr1"
+   "program_url": "https://newscience.ac/programs/camizestrant-serena6-esr1",
+   "registry": {
+    "nct": "NCT05774951",
+    "primary_completion": "2027-04-20",
+    "primary_completion_actual": false,
+    "earlier_completion": "2027-04-20",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": false,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "imfinzi-lung-cancer-pacific-4",
+   "nct": "NCT03833154",
    "drug": "Imfinzi (durvalumab) with stereotactic body radiotherapy",
    "company": "AstraZeneca",
    "ticker": "AZN",
@@ -2943,10 +4399,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/imfinzi-lung-cancer-pacific-4",
-   "program_url": "https://newscience.ac/programs/durvalumab-imfinzi-pacific"
+   "program_url": "https://newscience.ac/programs/durvalumab-imfinzi-pacific",
+   "registry": {
+    "nct": "NCT03833154",
+    "primary_completion": "2028-10-31",
+    "primary_completion_actual": false,
+    "earlier_completion": "2025-06-23",
+    "earlier_plan_on": "2022-11-02",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "imfinzi-oesophageal-cancer-kunlun",
+   "nct": "NCT04550260",
    "drug": "Imfinzi (durvalumab) with chemoradiotherapy",
    "company": "AstraZeneca",
    "ticker": "AZN",
@@ -2960,7 +4426,16 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/imfinzi-oesophageal-cancer-kunlun",
-   "program_url": "https://newscience.ac/programs/durvalumab-imfinzi-pacific"
+   "program_url": "https://newscience.ac/programs/durvalumab-imfinzi-pacific",
+   "registry": {
+    "nct": "NCT04550260",
+    "primary_completion": "2027-06-30",
+    "primary_completion_actual": false,
+    "earlier_completion": "2025-11-28",
+    "earlier_plan_on": "2022-11-02",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "laroprovstat-rosuvastatin-high-ldl-reazure-naive",
@@ -2977,10 +4452,12 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/laroprovstat-rosuvastatin-high-ldl-reazure-naive",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "opemalirsen-apol1-kidney-disease-appreciate",
+   "nct": "NCT06824987",
    "drug": "opemalirsen",
    "company": "AstraZeneca",
    "ticker": "AZN",
@@ -2994,10 +4471,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/opemalirsen-apol1-kidney-disease-appreciate",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06824987",
+    "primary_completion": "2027-10-01",
+    "primary_completion_actual": false,
+    "earlier_completion": "2027-08-30",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "puxitatug-samrotecan-endometrial-cancer-bluestar-endometrial01",
+   "nct": "NCT07044336",
    "drug": "puxitatug samrotecan",
    "company": "AstraZeneca",
    "ticker": "AZN",
@@ -3011,10 +4498,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/puxitatug-samrotecan-endometrial-cancer-bluestar-endometrial01",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07044336",
+    "primary_completion": "2027-10-15",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "rilvegostomig-biliary-cancer-artemide-biliary01",
+   "nct": "NCT06109779",
    "drug": "rilvegostomig with chemotherapy",
    "company": "AstraZeneca",
    "ticker": "AZN",
@@ -3028,10 +4525,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/rilvegostomig-biliary-cancer-artemide-biliary01",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06109779",
+    "primary_completion": "2029-01-02",
+    "primary_completion_actual": false,
+    "earlier_completion": "2029-06-29",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": false,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "rilvegostomig-liver-biliary-cancer-gemini-hepatobiliary",
+   "nct": "NCT05775159",
    "drug": "rilvegostomig with or without volrustomig",
    "company": "AstraZeneca",
    "ticker": "AZN",
@@ -3045,10 +4552,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/rilvegostomig-liver-biliary-cancer-gemini-hepatobiliary",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT05775159",
+    "primary_completion": "2026-10-27",
+    "primary_completion_actual": false,
+    "earlier_completion": "2025-12-31",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "saruparib-prostate-cancer-evopar-prostate01",
+   "nct": "NCT06120491",
    "drug": "saruparib with hormone therapy",
    "company": "AstraZeneca",
    "ticker": "AZN",
@@ -3062,10 +4579,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/saruparib-prostate-cancer-evopar-prostate01",
-   "program_url": "https://newscience.ac/programs/azd5305-saruparib"
+   "program_url": "https://newscience.ac/programs/azd5305-saruparib",
+   "registry": {
+    "nct": "NCT06120491",
+    "primary_completion": "2027-09-30",
+    "primary_completion_actual": false,
+    "earlier_completion": "2028-01-11",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": false,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "surovatamig-lymphoma-soundtrack-b",
+   "nct": "NCT06526793",
    "drug": "surovatamig",
    "company": "AstraZeneca",
    "ticker": "AZN",
@@ -3079,10 +4606,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/surovatamig-lymphoma-soundtrack-b",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06526793",
+    "primary_completion": "2028-04-21",
+    "primary_completion_actual": false,
+    "earlier_completion": "2027-03-10",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "tozorakimab-asthma-umbriel",
+   "nct": "NCT06932263",
    "drug": "tozorakimab",
    "company": "AstraZeneca",
    "ticker": "AZN",
@@ -3096,10 +4633,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/tozorakimab-asthma-umbriel",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06932263",
+    "primary_completion": "2027-06-07",
+    "primary_completion_actual": false,
+    "earlier_completion": "2027-06-24",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": false,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "tozorakimab-viral-lung-infection-tilia",
+   "nct": "NCT05624450",
    "drug": "tozorakimab",
    "company": "AstraZeneca",
    "ticker": "AZN",
@@ -3113,10 +4660,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/tozorakimab-viral-lung-infection-tilia",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT05624450",
+    "primary_completion": "2027-11-04",
+    "primary_completion_actual": false,
+    "earlier_completion": "2026-06-19",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "truqap-breast-cancer-capitello-292",
+   "nct": "NCT04862663",
    "drug": "Truqap (capivasertib) with palbociclib and Faslodex",
    "company": "AstraZeneca",
    "ticker": "AZN",
@@ -3130,10 +4687,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/truqap-breast-cancer-capitello-292",
-   "program_url": "https://newscience.ac/programs/capivasertib-truqap"
+   "program_url": "https://newscience.ac/programs/capivasertib-truqap",
+   "registry": {
+    "nct": "NCT04862663",
+    "primary_completion": "2027-11-01",
+    "primary_completion_actual": false,
+    "earlier_completion": "2025-10-07",
+    "earlier_plan_on": "2022-11-02",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "ultomiris-paediatric-nmosd-alxn1210-nmo-317",
+   "nct": "NCT05346354",
    "drug": "Ultomiris (ravulizumab)",
    "company": "AstraZeneca",
    "ticker": "AZN",
@@ -3147,10 +4714,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/ultomiris-paediatric-nmosd-alxn1210-nmo-317",
-   "program_url": "https://newscience.ac/programs/ravulizumab-ultomiris-301"
+   "program_url": "https://newscience.ac/programs/ravulizumab-ultomiris-301",
+   "registry": {
+    "nct": "NCT05346354",
+    "primary_completion": "2026-06-22",
+    "primary_completion_actual": false,
+    "earlier_completion": "2026-03-01",
+    "earlier_plan_on": "2022-11-02",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "volrustomig-cervical-cancer-evolve-cervical",
+   "nct": "NCT06079671",
    "drug": "volrustomig",
    "company": "AstraZeneca",
    "ticker": "AZN",
@@ -3164,10 +4741,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/volrustomig-cervical-cancer-evolve-cervical",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06079671",
+    "primary_completion": "2027-11-26",
+    "primary_completion_actual": false,
+    "earlier_completion": "2026-11-17",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "volrustomig-lung-cancer-evolve-01",
+   "nct": "NCT06448754",
    "drug": "volrustomig with chemotherapy",
    "company": "AstraZeneca",
    "ticker": "AZN",
@@ -3181,10 +4768,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/volrustomig-lung-cancer-evolve-01",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06448754",
+    "primary_completion": "2027-07-30",
+    "primary_completion_actual": false,
+    "earlier_completion": "2027-06-30",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": false,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "bel-sar-choroidal-melanoma-compass",
+   "nct": "NCT06007690",
    "drug": "bel-sar",
    "company": "Aura Biosciences",
    "ticker": "AURA",
@@ -3198,10 +4795,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/bel-sar-choroidal-melanoma-compass",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06007690",
+    "primary_completion": "2027-11-15",
+    "primary_completion_actual": false,
+    "earlier_completion": "2026-03-01",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "ap01-pulmonary-fibrosis-mist",
+   "nct": "NCT06329401",
    "drug": "AP01",
    "company": "Avalyn",
    "ticker": "AVLN",
@@ -3215,10 +4822,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/ap01-pulmonary-fibrosis-mist",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06329401",
+    "primary_completion": "2027-06",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "axs-05-smoking-summit",
+   "nct": "NCT07766655",
    "drug": "AXS-05",
    "company": "Axsome Therapeutics",
    "ticker": "AXSM",
@@ -3232,10 +4849,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/axs-05-smoking-summit",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07766655",
+    "primary_completion": "2027-12",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "solriamfetol-adhd-focus-2",
+   "nct": "NCT07717879",
    "drug": "solriamfetol",
    "company": "Axsome Therapeutics",
    "ticker": "AXSM",
@@ -3249,10 +4876,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/solriamfetol-adhd-focus-2",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07717879",
+    "primary_completion": "2028-06-30",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "solriamfetol-adhd-focus-3",
+   "nct": "NCT07717892",
    "drug": "solriamfetol",
    "company": "Axsome Therapeutics",
    "ticker": "AXSM",
@@ -3266,10 +4903,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/solriamfetol-adhd-focus-3",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07717892",
+    "primary_completion": "2028-06-30",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "solriamfetol-shift-work-sustain",
+   "nct": "NCT06568367",
    "drug": "solriamfetol",
    "company": "Axsome Therapeutics",
    "ticker": "AXSM",
@@ -3283,10 +4930,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/solriamfetol-shift-work-sustain",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06568367",
+    "primary_completion": "2026-12",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "bge-102-diabetic-macular-edema",
+   "nct": "NCT07812090",
    "drug": "BGE-102",
    "company": "BioAge Labs",
    "ticker": "BIOA",
@@ -3300,10 +4957,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/bge-102-diabetic-macular-edema",
-   "program_url": "https://newscience.ac/programs/bge-102"
+   "program_url": "https://newscience.ac/programs/bge-102",
+   "registry": {
+    "nct": "NCT07812090",
+    "primary_completion": "2027-11",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "taldefgrobep-obesity",
+   "nct": "NCT07281495",
    "drug": "taldefgrobep alfa",
    "company": "Biohaven",
    "ticker": "BHVN",
@@ -3317,10 +4984,21 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/taldefgrobep-obesity",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07281495",
+    "primary_completion": "2026-09",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "bhb-1893-ohcm-lionheart",
+   "analysis": "Interim analysis",
+   "nct": "NCT07755904",
    "drug": "BHB-1893",
    "company": "Braveheart Bio",
    "ticker": "BRVE",
@@ -3334,10 +5012,21 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/bhb-1893-ohcm-lionheart",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07755904",
+    "primary_completion": "2028-10",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "cemsidomide-myeloma-momentum",
+   "analysis": "First response rates",
+   "nct": "NCT07284758",
    "drug": "Cemsidomide",
    "company": "C4 Therapeutics",
    "ticker": "CCCC",
@@ -3351,10 +5040,21 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/cemsidomide-myeloma-momentum",
-   "program_url": "https://newscience.ac/programs/cft7455-cemsidomide"
+   "program_url": "https://newscience.ac/programs/cft7455-cemsidomide",
+   "registry": {
+    "nct": "NCT07284758",
+    "primary_completion": "2030-03",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "rese-cel-dermatomyositis",
+   "analysis": "Results from the 17-person group",
+   "nct": "NCT06154252",
    "drug": "rese-cel",
    "company": "Cabaletta Bio",
    "ticker": "CABA",
@@ -3368,10 +5068,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/rese-cel-dermatomyositis",
-   "program_url": "https://newscience.ac/programs/caba-201-reset-sle"
+   "program_url": "https://newscience.ac/programs/caba-201-reset-sle",
+   "registry": {
+    "nct": "NCT06154252",
+    "primary_completion": "2028-07",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "zervimesine-early-alzheimers-start",
+   "nct": "NCT05531656",
    "drug": "zervimesine",
    "company": "Cognition Therapeutics",
    "ticker": "CGTX",
@@ -3385,10 +5095,21 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/zervimesine-early-alzheimers-start",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT05531656",
+    "primary_completion": "2027-05-31",
+    "primary_completion_actual": false,
+    "earlier_completion": "2026-08-31",
+    "earlier_plan_on": "2022-11-02",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "ctx-471-neuroendocrine",
+   "analysis": "First stage results",
+   "nct": "NCT07684170",
    "drug": "CTX-471",
    "company": "Compass Therapeutics",
    "ticker": "CMPX",
@@ -3402,10 +5123,21 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/ctx-471-neuroendocrine",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07684170",
+    "primary_completion": "2028-09",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "eik1001-lung-cancer-teluride-008",
+   "analysis": "Interim analysis for dose selection",
+   "nct": "NCT07365319",
    "drug": "EIK1001",
    "company": "Eikon Therapeutics",
    "ticker": "EIKN",
@@ -3419,10 +5151,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/eik1001-lung-cancer-teluride-008",
-   "program_url": "https://newscience.ac/programs/eik1001"
+   "program_url": "https://newscience.ac/programs/eik1001",
+   "registry": {
+    "nct": "NCT07365319",
+    "primary_completion": "2035-12-31",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "evo756-migraine",
+   "nct": "NCT07616128",
    "drug": "EVO756",
    "company": "Evommune",
    "ticker": "EVMN",
@@ -3436,7 +5178,16 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/evo756-migraine",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07616128",
+    "primary_completion": "2027-10",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "fb-607-ibs-diarrhea",
@@ -3453,10 +5204,12 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/fb-607-ibs-diarrhea",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "gns561-bile-duct-cancer",
+   "nct": "NCT05874414",
    "drug": "GNS561",
    "company": "GENFIT",
    "ticker": null,
@@ -3470,7 +5223,16 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/gns561-bile-duct-cancer",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT05874414",
+    "primary_completion": "2027-12",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "nangibotide-liver-failure",
@@ -3487,7 +5249,8 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/nangibotide-liver-failure",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "cabotegravir-rilpivirine-hiv-cuatro",
@@ -3504,10 +5267,12 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/cabotegravir-rilpivirine-hiv-cuatro",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "ris-rez-small-cell-lung-cancer-embold-sclc-301",
+   "nct": "NCT07099898",
    "drug": "Ris-Rez (risvutatug rezetecan)",
    "company": "GSK",
    "ticker": "GSK",
@@ -3521,7 +5286,16 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/ris-rez-small-cell-lung-cancer-embold-sclc-301",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07099898",
+    "primary_completion": "2027-11-05",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "velzatinib-gist",
@@ -3538,10 +5312,12 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/velzatinib-gist",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "obudanersen-angelman-syndrome-reveal",
+   "nct": "NCT06914609",
    "drug": "Obudanersen",
    "company": "Ionis",
    "ticker": "IONS",
@@ -3555,10 +5331,21 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/obudanersen-angelman-syndrome-reveal",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06914609",
+    "primary_completion": "2027-08",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "ataciguat-aortic-valve-stenosis-katalyst-av",
+   "analysis": "Week 48 results",
+   "nct": "NCT07001800",
    "drug": "ataciguat",
    "company": "Kardigan",
    "ticker": "KARD",
@@ -3572,10 +5359,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/ataciguat-aortic-valve-stenosis-katalyst-av",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07001800",
+    "primary_completion": "2028-08-31",
+    "primary_completion_actual": false,
+    "earlier_completion": "2028-08-31",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": false,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "kpl-387-recurrent-pericarditis-pastorale",
+   "nct": "NCT07010159",
    "drug": "KPL-387",
    "company": "Kiniksa",
    "ticker": "KNSA",
@@ -3589,7 +5386,16 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/kpl-387-recurrent-pericarditis-pastorale",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07010159",
+    "primary_completion": "2027-12-31",
+    "primary_completion_actual": false,
+    "earlier_completion": "2027-12-31",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": false,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "ltg-321-osteoarthritis-pain",
@@ -3606,7 +5412,8 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/ltg-321-osteoarthritis-pain",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "onzotrigine-bunionectomy-pain",
@@ -3623,10 +5430,12 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/onzotrigine-bunionectomy-pain",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "lasofoxifene-breast-cancer-elaine-3",
+   "nct": "NCT05696626",
    "drug": "Lasofoxifene",
    "company": "LeonaBio",
    "ticker": "LONA",
@@ -3640,10 +5449,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/lasofoxifene-breast-cancer-elaine-3",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT05696626",
+    "primary_completion": "2027-04",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "ml-007c-ma-alzheimers-psychosis-vista",
+   "nct": "NCT06887192",
    "drug": "ML-007C-MA",
    "company": "MapLight Therapeutics",
    "ticker": "MPLT",
@@ -3657,10 +5476,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/ml-007c-ma-alzheimers-psychosis-vista",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06887192",
+    "primary_completion": "2027-12",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "elamipretide-dry-amd-renew",
+   "nct": "NCT06373731",
    "drug": "elamipretide",
    "company": "Mighty Therapeutics",
    "ticker": null,
@@ -3674,10 +5503,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/elamipretide-dry-amd-renew",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06373731",
+    "primary_completion": "2027-08",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "roluperidone-schizophrenia-negative-symptoms",
+   "nct": "NCT07565428",
    "drug": "roluperidone",
    "company": "Minerva Neurosciences",
    "ticker": "NERV",
@@ -3691,7 +5530,16 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/roluperidone-schizophrenia-negative-symptoms",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07565428",
+    "primary_completion": "2027-12",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "agent-797-ards",
@@ -3708,10 +5556,12 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/agent-797-ards",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "mrt-8102-gout-gemini-1",
+   "analysis": "Initial data",
    "drug": "MRT-8102",
    "company": "Monte Rosa Therapeutics",
    "ticker": "GLUE",
@@ -3725,7 +5575,8 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/mrt-8102-gout-gemini-1",
-   "program_url": "https://newscience.ac/programs/mrt-8102"
+   "program_url": "https://newscience.ac/programs/mrt-8102",
+   "registry": null
   },
   {
    "slug": "ngn-401-rett-syndrome-embolden",
@@ -3742,7 +5593,8 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/ngn-401-rett-syndrome-embolden",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "amylin-355-obesity",
@@ -3759,7 +5611,8 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/amylin-355-obesity",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "cagrilintide-obesity-renew",
@@ -3776,10 +5629,12 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/cagrilintide-obesity-renew",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "cagrisema-heart-redefine-3",
+   "nct": "NCT05669755",
    "drug": "CagriSema (cagrilintide and semaglutide)",
    "company": "Novo Nordisk",
    "ticker": "NVO",
@@ -3793,7 +5648,16 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/cagrisema-heart-redefine-3",
-   "program_url": "https://newscience.ac/programs/cagrisema-redefine1"
+   "program_url": "https://newscience.ac/programs/cagrisema-redefine1",
+   "registry": {
+    "nct": "NCT05669755",
+    "primary_completion": "2027-09-01",
+    "primary_completion_actual": false,
+    "earlier_completion": "2027-09-01",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": false,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "cagrisema-type-2-diabetes-reimagine-switch",
@@ -3810,7 +5674,8 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/cagrisema-type-2-diabetes-reimagine-switch",
-   "program_url": "https://newscience.ac/programs/cagrisema-redefine1"
+   "program_url": "https://newscience.ac/programs/cagrisema-redefine1",
+   "registry": null
   },
   {
    "slug": "efruxifermin-mash",
@@ -3827,10 +5692,12 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/efruxifermin-mash",
-   "program_url": "https://newscience.ac/programs/efruxifermin-harmony-mash"
+   "program_url": "https://newscience.ac/programs/efruxifermin-harmony-mash",
+   "registry": null
   },
   {
    "slug": "ubt251-type-2-diabetes",
+   "nct": "NCT07668388",
    "drug": "UBT251",
    "company": "Novo Nordisk",
    "ticker": "NVO",
@@ -3844,7 +5711,16 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/ubt251-type-2-diabetes",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07668388",
+    "primary_completion": "2027-10-04",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "od-001-ulcerative-colitis-monotherapy",
@@ -3861,7 +5737,8 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/od-001-ulcerative-colitis-monotherapy",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "od-001-ulcerative-colitis-vedolizumab",
@@ -3878,7 +5755,8 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/od-001-ulcerative-colitis-vedolizumab",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "ov329-focal-epilepsy",
@@ -3895,10 +5773,12 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/ov329-focal-epilepsy",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "qtorin-rapamycin-angiokeratomas-lotu",
+   "nct": "NCT07552077",
    "drug": "QTORIN rapamycin",
    "company": "Palvella Therapeutics",
    "ticker": "PVLA",
@@ -3912,10 +5792,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/qtorin-rapamycin-angiokeratomas-lotu",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07552077",
+    "primary_completion": "2027-08",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "intra-arterial-gemcitabine-pancreatic-cancer-tiger-pac",
+   "nct": "NCT03257033",
    "drug": "intra-arterial gemcitabine",
    "company": "RenovoRx",
    "ticker": "RNXT",
@@ -3929,10 +5819,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/intra-arterial-gemcitabine-pancreatic-cancer-tiger-pac",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT03257033",
+    "primary_completion": "2027-06",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "denifanstat-acne-aurora",
+   "nct": "NCT07863193",
    "drug": "denifanstat",
    "company": "Sagimet Biosciences",
    "ticker": "SGMT",
@@ -3946,10 +5846,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/denifanstat-acne-aurora",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07863193",
+    "primary_completion": "2027-08",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "tx45-ph-ild-alpine",
+   "analysis": "Interim results",
    "drug": "TX45",
    "company": "Tectonic Therapeutic",
    "ticker": "TECX",
@@ -3963,10 +5873,12 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/tx45-ph-ild-alpine",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "pegtibatinase-homocystinuria-harmony",
+   "nct": "NCT06247085",
    "drug": "pegtibatinase",
    "company": "Travere Therapeutics",
    "ticker": "TVTX",
@@ -3980,10 +5892,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/pegtibatinase-homocystinuria-harmony",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06247085",
+    "primary_completion": "2027-08",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "haduvio-ipf-cough-ocean-2",
+   "nct": "NCT07868419",
    "drug": "Haduvio",
    "company": "Trevi Therapeutics",
    "ticker": "TRVI",
@@ -3997,10 +5919,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/haduvio-ipf-cough-ocean-2",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07868419",
+    "primary_completion": "2027-08",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "haduvio-refractory-cough-lake",
+   "nct": "NCT07671924",
    "drug": "Haduvio",
    "company": "Trevi Therapeutics",
    "ticker": "TRVI",
@@ -4014,10 +5946,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/haduvio-refractory-cough-lake",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07671924",
+    "primary_completion": "2027-09",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "verekitug-copd-venture",
+   "nct": "NCT06981078",
    "drug": "verekitug",
    "company": "Upstream Bio",
    "ticker": "UPB",
@@ -4031,10 +5973,21 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/verekitug-copd-venture",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06981078",
+    "primary_completion": "2027-08",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "vs-7375-colorectal-target-d-203",
+   "analysis": "Initial data",
+   "nct": "NCT07659795",
    "drug": "VS-7375",
    "company": "Verastem Oncology",
    "ticker": "VSTM",
@@ -4048,10 +6001,21 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/vs-7375-colorectal-target-d-203",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07659795",
+    "primary_completion": "2027-06",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "vs-7375-lung-target-d-202",
+   "analysis": "Initial data",
+   "nct": "NCT07659782",
    "drug": "VS-7375",
    "company": "Verastem Oncology",
    "ticker": "VSTM",
@@ -4065,10 +6029,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/vs-7375-lung-target-d-202",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07659782",
+    "primary_completion": "2027-06",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "mizagliflozin-post-bariatric-emerge",
+   "nct": "NCT07760961",
    "drug": "mizagliflozin",
    "company": "Vogenx",
    "ticker": "VOGX",
@@ -4082,10 +6056,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/mizagliflozin-post-bariatric-emerge",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07760961",
+    "primary_completion": "2027-10",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "xmab942-ulcerative-colitis-xenith",
+   "nct": "NCT06619990",
    "drug": "XmAb942",
    "company": "Xencor",
    "ticker": "XNCR",
@@ -4099,10 +6083,20 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/xmab942-ulcerative-colitis-xenith",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06619990",
+    "primary_completion": "2027-12",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "yb-101-graves-direction-gd",
+   "nct": "NCT07682896",
    "drug": "YB-101",
    "company": "Yarrow Bioscience",
    "ticker": "YARW",
@@ -4116,7 +6110,16 @@
    "status": "waiting",
    "expected": "in the second half of 2027",
    "url": "https://newscience.ac/expected-trial-results/yb-101-graves-direction-gd",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07682896",
+    "primary_completion": "2027-12",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "remlifanserin-lewy-body-psychosis",
@@ -4133,10 +6136,12 @@
    "status": "waiting",
    "expected": "in the fourth quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/remlifanserin-lewy-body-psychosis",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "neflamapimod-als-experts",
+   "analysis": "Initial data",
    "drug": "neflamapimod",
    "company": "CervoMed",
    "ticker": "CRVO",
@@ -4150,10 +6155,12 @@
    "status": "waiting",
    "expected": "in the fourth quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/neflamapimod-als-experts",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "eb06-vitiligo",
+   "nct": "NCT07889492",
    "drug": "EB06",
    "company": "Edesa Biotech",
    "ticker": "EDSA",
@@ -4167,7 +6174,16 @@
    "status": "waiting",
    "expected": "in the fourth quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/eb06-vitiligo",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07889492",
+    "primary_completion": "2027-12",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "duravyu-dme-capri",
@@ -4184,7 +6200,8 @@
    "status": "waiting",
    "expected": "in the fourth quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/duravyu-dme-capri",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "duravyu-dme-como",
@@ -4201,10 +6218,12 @@
    "status": "waiting",
    "expected": "in the fourth quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/duravyu-dme-como",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "olevaprubart-atopic-dermatitis-adaptive",
+   "nct": "NCT07037901",
    "drug": "olevaprubart (IMG-007)",
    "company": "ImageneBio",
    "ticker": "IMA",
@@ -4218,10 +6237,20 @@
    "status": "waiting",
    "expected": "in the fourth quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/olevaprubart-atopic-dermatitis-adaptive",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07037901",
+    "primary_completion": "2027-12",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "pali-2108-ulcerative-colitis-ascentra-uc",
+   "nct": "NCT07845487",
    "drug": "PALI-2108",
    "company": "Palisade Bio",
    "ticker": "PALI",
@@ -4235,10 +6264,20 @@
    "status": "waiting",
    "expected": "in the fourth quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/pali-2108-ulcerative-colitis-ascentra-uc",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07845487",
+    "primary_completion": "2027-10",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "scy-770-polycystic-kidney",
+   "analysis": "Interim analysis",
    "drug": "SCY-770",
    "company": "SCYNEXIS",
    "ticker": "SCYX",
@@ -4252,7 +6291,8 @@
    "status": "waiting",
    "expected": "in the fourth quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/scy-770-polycystic-kidney",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "epetraborole-abscessus-lung",
@@ -4269,10 +6309,12 @@
    "status": "waiting",
    "expected": "late in 2027",
    "url": "https://newscience.ac/expected-trial-results/epetraborole-abscessus-lung",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "ap02-ipf-aura",
+   "nct": "NCT07194382",
    "drug": "AP02",
    "company": "Avalyn",
    "ticker": "AVLN",
@@ -4286,10 +6328,21 @@
    "status": "waiting",
    "expected": "late in 2027",
    "url": "https://newscience.ac/expected-trial-results/ap02-ipf-aura",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07194382",
+    "primary_completion": "2026-12",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "atebimetinib-cemiplimab-lung-cancer",
+   "analysis": "Preliminary results",
+   "nct": "NCT07946848",
    "drug": "atebimetinib",
    "company": "Immuneering",
    "ticker": "IMRX",
@@ -4303,7 +6356,16 @@
    "status": "waiting",
    "expected": "late in 2027",
    "url": "https://newscience.ac/expected-trial-results/atebimetinib-cemiplimab-lung-cancer",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07946848",
+    "primary_completion": "2029-05",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "imvt-1402-graves-forward",
@@ -4320,10 +6382,12 @@
    "status": "waiting",
    "expected": "late in 2027",
    "url": "https://newscience.ac/expected-trial-results/imvt-1402-graves-forward",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "nebaprubart-immune-kidney-diseases",
+   "analysis": "Interim results",
    "drug": "nebaprubart",
    "company": "JJP Biologics",
    "ticker": null,
@@ -4337,10 +6401,12 @@
    "status": "waiting",
    "expected": "late in 2027",
    "url": "https://newscience.ac/expected-trial-results/nebaprubart-immune-kidney-diseases",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "kt-621-asthma-breadth",
+   "nct": "NCT07323654",
    "drug": "KT-621",
    "company": "Kymera Therapeutics",
    "ticker": "KYMR",
@@ -4354,10 +6420,20 @@
    "status": "waiting",
    "expected": "late in 2027",
    "url": "https://newscience.ac/expected-trial-results/kt-621-asthma-breadth",
-   "program_url": "https://newscience.ac/programs/kt-621"
+   "program_url": "https://newscience.ac/programs/kt-621",
+   "registry": {
+    "nct": "NCT07323654",
+    "primary_completion": "2027-12",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "resmetirom-mash-cirrhosis-maestro-outcomes",
+   "nct": "NCT05500222",
    "drug": "resmetirom",
    "company": "Madrigal Pharmaceuticals",
    "ticker": "MDGL",
@@ -4371,27 +6447,20 @@
    "status": "waiting",
    "expected": "late in 2027",
    "url": "https://newscience.ac/expected-trial-results/resmetirom-mash-cirrhosis-maestro-outcomes",
-   "program_url": "https://newscience.ac/programs/resmetirom-rezdiffra"
-  },
-  {
-   "slug": "sab-142-type-1-diabetes-safeguard",
-   "drug": "SAB-142",
-   "company": "SAB BIO",
-   "ticker": "SABS",
-   "for": "newly diagnosed stage 3 type 1 diabetes",
-   "trial": "SAFEGUARD",
-   "phase": "2b",
-   "pivotal": true,
-   "quote": "topline data are expected in late Q4 2027/early Q1 2028.",
-   "source_url": "https://www.biospace.com/press-releases/sab-bio-completes-enrollment-in-pivotal-safeguard-study-of-sab-142-in-newly-diagnosed-stage-3-type-1-diabetes",
-   "announced_on": "2026-12-17",
-   "status": "waiting",
-   "expected": "late in 2027",
-   "url": "https://newscience.ac/expected-trial-results/sab-142-type-1-diabetes-safeguard",
-   "program_url": null
+   "program_url": "https://newscience.ac/programs/resmetirom-rezdiffra",
+   "registry": {
+    "nct": "NCT05500222",
+    "primary_completion": "2026-12",
+    "primary_completion_actual": false,
+    "earlier_completion": "2025-08-31",
+    "earlier_plan_on": "2022-11-02",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "ebribafusp-alfa-rare-kidney",
+   "analysis": "Initial data",
    "drug": "ebribafusp alfa",
    "company": "Akebia Therapeutics",
    "ticker": "AKBA",
@@ -4405,10 +6474,13 @@
    "status": "waiting",
    "expected": "during 2027",
    "url": "https://newscience.ac/expected-trial-results/ebribafusp-alfa-rare-kidney",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "epetraborole-polycythemia-vera",
+   "analysis": "Part 1 updates",
+   "nct": "NCT07891533",
    "drug": "epetraborole",
    "company": "AN2 Therapeutics",
    "ticker": "ANTX",
@@ -4422,10 +6494,21 @@
    "status": "waiting",
    "expected": "during 2027",
    "url": "https://newscience.ac/expected-trial-results/epetraborole-polycythemia-vera",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07891533",
+    "primary_completion": "2029-04",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "bmn-333-achondroplasia",
+   "analysis": "Dose response",
+   "nct": "NCT07441876",
    "drug": "BMN 333",
    "company": "BioMarin",
    "ticker": "BMRN",
@@ -4439,10 +6522,38 @@
    "status": "waiting",
    "expected": "during 2027",
    "url": "https://newscience.ac/expected-trial-results/bmn-333-achondroplasia",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07441876",
+    "primary_completion": "2029-06",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
+  },
+  {
+   "slug": "sotyktu-sjogrens-disease",
+   "drug": "Sotyktu",
+   "company": "Bristol Myers Squibb",
+   "ticker": "BMY",
+   "for": "Sjögren's disease",
+   "trial": null,
+   "phase": "3",
+   "pivotal": true,
+   "quote": "evaluating Sotyktu in the ongoing Phase 3 POETYK clinical trial in Sjögren's disease, with results expected in 2027.",
+   "source_url": "https://finviz.com/news/427230/bristol-myers-squibb-announces-results-from-phase-3-poetyk-sle-1-and-poetyk-sle-2-trials-evaluating-sotyktu-deucravacitinib-in-systemic-lupus-erythematosus",
+   "announced_on": "2026-11-25",
+   "status": "waiting",
+   "expected": "during 2027",
+   "url": "https://newscience.ac/expected-trial-results/sotyktu-sjogrens-disease",
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "relacorilant-endometrial-bella-c",
+   "nct": "NCT06906341",
    "drug": "relacorilant",
    "company": "Corcept Therapeutics",
    "ticker": "CORT",
@@ -4456,10 +6567,20 @@
    "status": "waiting",
    "expected": "during 2027",
    "url": "https://newscience.ac/expected-trial-results/relacorilant-endometrial-bella-c",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06906341",
+    "primary_completion": "2027-12",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "relacorilant-ovarian-bella-b",
+   "nct": "NCT06906341",
    "drug": "relacorilant",
    "company": "Corcept Therapeutics",
    "ticker": "CORT",
@@ -4473,10 +6594,20 @@
    "status": "waiting",
    "expected": "during 2027",
    "url": "https://newscience.ac/expected-trial-results/relacorilant-ovarian-bella-b",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06906341",
+    "primary_completion": "2027-12",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "relacorilant-pancreatic-trident",
+   "nct": "NCT07259317",
    "drug": "relacorilant",
    "company": "Corcept Therapeutics",
    "ticker": "CORT",
@@ -4490,10 +6621,20 @@
    "status": "waiting",
    "expected": "during 2027",
    "url": "https://newscience.ac/expected-trial-results/relacorilant-pancreatic-trident",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07259317",
+    "primary_completion": "2027-09",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "dare-hpv-infection",
+   "nct": "NCT07601074",
    "drug": "DARE-HPV",
    "company": "Daré Bioscience",
    "ticker": "DARE",
@@ -4507,10 +6648,20 @@
    "status": "waiting",
    "expected": "during 2027",
    "url": "https://newscience.ac/expected-trial-results/dare-hpv-infection",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07601074",
+    "primary_completion": "2027-10",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "dt120-major-depression-ascend",
+   "nct": "NCT07592689",
    "drug": "DT120 ODT",
    "company": "Definium Therapeutics",
    "ticker": "DFTX",
@@ -4524,10 +6675,20 @@
    "status": "waiting",
    "expected": "during 2027",
    "url": "https://newscience.ac/expected-trial-results/dt120-major-depression-ascend",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07592689",
+    "primary_completion": "2027-09",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "dt-168-fuchs-dystrophy",
+   "nct": "NCT07024693",
    "drug": "DT-168",
    "company": "Design Therapeutics",
    "ticker": "DSGN",
@@ -4541,10 +6702,20 @@
    "status": "waiting",
    "expected": "during 2027",
    "url": "https://newscience.ac/expected-trial-results/dt-168-fuchs-dystrophy",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07024693",
+    "primary_completion": "2027-12",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "selcodebart-inflammatory-bowel-disease",
+   "analysis": "Initial data",
    "drug": "selcodebart",
    "company": "Disc Medicine",
    "ticker": "IRON",
@@ -4558,10 +6729,13 @@
    "status": "waiting",
    "expected": "during 2027",
    "url": "https://newscience.ac/expected-trial-results/selcodebart-inflammatory-bowel-disease",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "zelicapavir-rsv-adults-resolve",
+   "analysis": "Phase 2b results",
+   "nct": "NCT07908381",
    "drug": "zelicapavir",
    "company": "Enanta Pharmaceuticals",
    "ticker": "ENTA",
@@ -4575,10 +6749,20 @@
    "status": "waiting",
    "expected": "during 2027",
    "url": "https://newscience.ac/expected-trial-results/zelicapavir-rsv-adults-resolve",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07908381",
+    "primary_completion": "2029-07",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "imvt-1402-myasthenia",
+   "nct": "NCT07039916",
    "drug": "IMVT-1402",
    "company": "Immunovant",
    "ticker": "IMVT",
@@ -4592,10 +6776,20 @@
    "status": "waiting",
    "expected": "during 2027",
    "url": "https://newscience.ac/expected-trial-results/imvt-1402-myasthenia",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07039916",
+    "primary_completion": "2027-12",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "kb801-neurotrophic-keratitis-emerald-1",
+   "nct": "NCT06999733",
    "drug": "KB801",
    "company": "Krystal Biotech",
    "ticker": "KRYS",
@@ -4609,10 +6803,21 @@
    "status": "waiting",
    "expected": "during 2027",
    "url": "https://newscience.ac/expected-trial-results/kb801-neurotrophic-keratitis-emerald-1",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06999733",
+    "primary_completion": "2026-12",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "ateganosine-lung-cancer-thio-104",
+   "analysis": "Interim analysis",
+   "nct": "NCT06908304",
    "drug": "ateganosine",
    "company": "MAIA Biotechnology",
    "ticker": "MAIA",
@@ -4626,10 +6831,20 @@
    "status": "waiting",
    "expected": "during 2027",
    "url": "https://newscience.ac/expected-trial-results/ateganosine-lung-cancer-thio-104",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06908304",
+    "primary_completion": "2027-07-31",
+    "primary_completion_actual": false,
+    "earlier_completion": "2026-07-29",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "mze782-phenylketonuria-cipher",
+   "nct": "NCT07694440",
    "drug": "MZE782",
    "company": "Maze Therapeutics",
    "ticker": "MAZE",
@@ -4643,10 +6858,20 @@
    "status": "waiting",
    "expected": "during 2027",
    "url": "https://newscience.ac/expected-trial-results/mze782-phenylketonuria-cipher",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07694440",
+    "primary_completion": "2027-12",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "mrm-3379-fragile-x-bloom",
+   "nct": "NCT07209462",
    "drug": "MRM-3379",
    "company": "Mirum Pharmaceuticals",
    "ticker": "MIRM",
@@ -4660,10 +6885,20 @@
    "status": "waiting",
    "expected": "during 2027",
    "url": "https://newscience.ac/expected-trial-results/mrm-3379-fragile-x-bloom",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07209462",
+    "primary_completion": "2027-10",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "mrt-2359-prostate-cancer-modefire-1",
+   "nct": "NCT07745361",
    "drug": "MRT-2359",
    "company": "Monte Rosa Therapeutics",
    "ticker": "GLUE",
@@ -4677,7 +6912,16 @@
    "status": "waiting",
    "expected": "during 2027",
    "url": "https://newscience.ac/expected-trial-results/mrt-2359-prostate-cancer-modefire-1",
-   "program_url": "https://newscience.ac/programs/mrt-2359"
+   "program_url": "https://newscience.ac/programs/mrt-2359",
+   "registry": {
+    "nct": "NCT07745361",
+    "primary_completion": "2027-10",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "direclidine-schizophrenia",
@@ -4694,7 +6938,8 @@
    "status": "waiting",
    "expected": "during 2027",
    "url": "https://newscience.ac/expected-trial-results/direclidine-schizophrenia",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "osavampator-major-depression",
@@ -4711,10 +6956,12 @@
    "status": "waiting",
    "expected": "during 2027",
    "url": "https://newscience.ac/expected-trial-results/osavampator-major-depression",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "elsunersen-scn2a-epilepsy-embrave3",
+   "nct": "NCT07019922",
    "drug": "elsunersen",
    "company": "Praxis Precision Medicines",
    "ticker": "PRAX",
@@ -4728,10 +6975,21 @@
    "status": "waiting",
    "expected": "during 2027",
    "url": "https://newscience.ac/expected-trial-results/elsunersen-scn2a-epilepsy-embrave3",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07019922",
+    "primary_completion": "2026-12",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "daraxonrasib-lung-cancer-rasolve-301",
+   "analysis": "Initial results",
+   "nct": "NCT06881784",
    "drug": "daraxonrasib",
    "company": "Revolution Medicines",
    "ticker": "RVMD",
@@ -4745,7 +7003,16 @@
    "status": "waiting",
    "expected": "during 2027",
    "url": "https://newscience.ac/expected-trial-results/daraxonrasib-lung-cancer-rasolve-301",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06881784",
+    "primary_completion": "2027-12-01",
+    "primary_completion_actual": false,
+    "earlier_completion": "2027-12-01",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": false,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "anxu-chronic-gvhd-china",
@@ -4762,10 +7029,12 @@
    "status": "waiting",
    "expected": "during 2027",
    "url": "https://newscience.ac/expected-trial-results/anxu-chronic-gvhd-china",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "brivekimig-hidradenitis",
+   "nct": "NCT07170917",
    "drug": "brivekimig",
    "company": "Sanofi",
    "ticker": "SNY",
@@ -4779,7 +7048,16 @@
    "status": "waiting",
    "expected": "during 2027",
    "url": "https://newscience.ac/expected-trial-results/brivekimig-hidradenitis",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07170917",
+    "primary_completion": "2027-02-09",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "fitusiran-haemophilia",
@@ -4796,10 +7074,12 @@
    "status": "waiting",
    "expected": "during 2027",
    "url": "https://newscience.ac/expected-trial-results/fitusiran-haemophilia",
-   "program_url": "https://newscience.ac/programs/fitusiran-qfitlia"
+   "program_url": "https://newscience.ac/programs/fitusiran-qfitlia",
+   "registry": null
   },
   {
    "slug": "lunsekimig-high-risk-asthma",
+   "nct": "NCT06676319",
    "drug": "lunsekimig",
    "company": "Sanofi",
    "ticker": "SNY",
@@ -4813,10 +7093,20 @@
    "status": "waiting",
    "expected": "during 2027",
    "url": "https://newscience.ac/expected-trial-results/lunsekimig-high-risk-asthma",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06676319",
+    "primary_completion": "2027-06-21",
+    "primary_completion_actual": false,
+    "earlier_completion": "2027-10-12",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": false,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "riliprubart-cidp",
+   "nct": "NCT06290141",
    "drug": "riliprubart",
    "company": "Sanofi",
    "ticker": "SNY",
@@ -4830,7 +7120,16 @@
    "status": "waiting",
    "expected": "during 2027",
    "url": "https://newscience.ac/expected-trial-results/riliprubart-cidp",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06290141",
+    "primary_completion": "2027-07-09",
+    "primary_completion_actual": false,
+    "earlier_completion": "2025-11-05",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "sp0202-pneumococcal-vaccine",
@@ -4847,7 +7146,8 @@
    "status": "waiting",
    "expected": "during 2027",
    "url": "https://newscience.ac/expected-trial-results/sp0202-pneumococcal-vaccine",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "sp0218-yellow-fever-vaccine",
@@ -4864,7 +7164,8 @@
    "status": "waiting",
    "expected": "during 2027",
    "url": "https://newscience.ac/expected-trial-results/sp0218-yellow-fever-vaccine",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "elegrobart-thyroid-eye-china",
@@ -4881,7 +7182,8 @@
    "status": "waiting",
    "expected": "during 2027",
    "url": "https://newscience.ac/expected-trial-results/elegrobart-thyroid-eye-china",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "icovamenib-obesity-opal",
@@ -4898,7 +7200,8 @@
    "status": "waiting",
    "expected": "by the end of 2027",
    "url": "https://newscience.ac/expected-trial-results/icovamenib-obesity-opal",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "relacorilant-prostate-cancer",
@@ -4915,10 +7218,13 @@
    "status": "waiting",
    "expected": "by the end of 2027",
    "url": "https://newscience.ac/expected-trial-results/relacorilant-prostate-cancer",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "claseprubart-cidp-captivate-part-a",
+   "analysis": "Part A results",
+   "nct": "NCT06858579",
    "drug": "claseprubart",
    "company": "Dianthus Therapeutics",
    "ticker": "DNTH",
@@ -4932,10 +7238,20 @@
    "status": "waiting",
    "expected": "by the end of 2027",
    "url": "https://newscience.ac/expected-trial-results/claseprubart-cidp-captivate-part-a",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06858579",
+    "primary_completion": "2028-12-31",
+    "primary_completion_actual": false,
+    "earlier_completion": "2028-12-31",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": false,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "kio-301-retinitis-pigmentosa-abacus-2",
+   "nct": "NCT06628947",
    "drug": "KIO-301",
    "company": "Kiora Pharmaceuticals",
    "ticker": "KPRX",
@@ -4949,10 +7265,21 @@
    "status": "waiting",
    "expected": "by the end of 2027",
    "url": "https://newscience.ac/expected-trial-results/kio-301-retinitis-pigmentosa-abacus-2",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06628947",
+    "primary_completion": "2027-08",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "amsoki-cel-melanoma-agni-01",
+   "analysis": "Group studied for registration",
+   "nct": "NCT06060613",
    "drug": "amsoki-cel",
    "company": "Obsidian Therapeutics",
    "ticker": "OBX",
@@ -4966,10 +7293,20 @@
    "status": "waiting",
    "expected": "by the end of 2027",
    "url": "https://newscience.ac/expected-trial-results/amsoki-cel-melanoma-agni-01",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT06060613",
+    "primary_completion": "2029-06-30",
+    "primary_completion_actual": false,
+    "earlier_completion": "2025-10-30",
+    "earlier_plan_on": "2025-06-18",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "urcosimod-corneal-pain-neptune",
+   "nct": "NCT07838506",
    "drug": "urcosimod",
    "company": "OKYO Pharma",
    "ticker": "OKYO",
@@ -4983,7 +7320,16 @@
    "status": "waiting",
    "expected": "by the end of 2027",
    "url": "https://newscience.ac/expected-trial-results/urcosimod-corneal-pain-neptune",
-   "program_url": null
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07838506",
+    "primary_completion": "2027-05",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "opgx-lca5-leber-amaurosis",
@@ -5000,7 +7346,8 @@
    "status": "waiting",
    "expected": "by the end of 2027",
    "url": "https://newscience.ac/expected-trial-results/opgx-lca5-leber-amaurosis",
-   "program_url": null
+   "program_url": null,
+   "registry": null
   },
   {
    "slug": "vafidemstat-schizophrenia-evolution",
@@ -5017,7 +7364,35 @@
    "status": "waiting",
    "expected": "by the end of 2027",
    "url": "https://newscience.ac/expected-trial-results/vafidemstat-schizophrenia-evolution",
-   "program_url": null
+   "program_url": null,
+   "registry": null
+  },
+  {
+   "slug": "sab-142-type-1-diabetes-safeguard",
+   "nct": "NCT07187531",
+   "drug": "SAB-142",
+   "company": "SAB BIO",
+   "ticker": "SABS",
+   "for": "newly diagnosed stage 3 type 1 diabetes",
+   "trial": "SAFEGUARD",
+   "phase": "2b",
+   "pivotal": true,
+   "quote": "topline data are expected in late Q4 2027/early Q1 2028.",
+   "source_url": "https://www.biospace.com/press-releases/sab-bio-completes-enrollment-in-pivotal-safeguard-study-of-sab-142-in-newly-diagnosed-stage-3-type-1-diabetes",
+   "announced_on": "2026-12-17",
+   "status": "waiting",
+   "expected": "in late 2027 or early 2028",
+   "url": "https://newscience.ac/expected-trial-results/sab-142-type-1-diabetes-safeguard",
+   "program_url": null,
+   "registry": {
+    "nct": "NCT07187531",
+    "primary_completion": "2028-11",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   }
  ]
 }
