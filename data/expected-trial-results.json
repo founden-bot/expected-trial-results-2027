@@ -25,6 +25,7 @@
   },
   {
    "slug": "vensobafusp-alfa-iga-nephropathy",
+   "nct": "NCT05517980",
    "analysis": "Interim data at 13 weeks",
    "drug": "vensobafusp alfa",
    "company": "Jasper Therapeutics",
@@ -40,7 +41,15 @@
    "expected": "in January 2027",
    "url": "https://newscience.ac/expected-trial-results/vensobafusp-alfa-iga-nephropathy",
    "program_url": null,
-   "registry": null
+   "registry": {
+    "nct": "NCT05517980",
+    "primary_completion": "2028-12",
+    "primary_completion_actual": false,
+    "earlier_completion": "2025-09-30",
+    "earlier_plan_on": "2022-11-02",
+    "moved_later": true,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "tx45-ph-hfpef-apex",
@@ -309,6 +318,7 @@
   },
   {
    "slug": "ampligen-pancreatic-cancer-duripanc",
+   "nct": "NCT05927142",
    "drug": "Ampligen",
    "company": "AIM ImmunoTech",
    "ticker": "AIM",
@@ -323,7 +333,15 @@
    "expected": "in the first quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/ampligen-pancreatic-cancer-duripanc",
    "program_url": null,
-   "registry": null
+   "registry": {
+    "nct": "NCT05927142",
+    "primary_completion": "2026-12",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-28"
+   }
   },
   {
    "slug": "zoryve-foam-hidradenitis",
@@ -345,6 +363,7 @@
   },
   {
    "slug": "ars-2-chronic-hives",
+   "nct": "NCT06927999",
    "analysis": "Interim data",
    "drug": "ARS-2",
    "company": "ARS Pharma",
@@ -360,7 +379,15 @@
    "expected": "in the first quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/ars-2-chronic-hives",
    "program_url": null,
-   "registry": null
+   "registry": {
+    "nct": "NCT06927999",
+    "primary_completion": "2027-06",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-27"
+   }
   },
   {
    "slug": "solriamfetol-binge-eating-engage",
@@ -555,6 +582,7 @@
   },
   {
    "slug": "zelicapavir-rsv-children-lotus",
+   "nct": "NCT07482657",
    "drug": "zelicapavir",
    "company": "Enanta Pharmaceuticals",
    "ticker": "ENTA",
@@ -569,7 +597,15 @@
    "expected": "in the first quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/zelicapavir-rsv-children-lotus",
    "program_url": null,
-   "registry": null
+   "registry": {
+    "nct": "NCT07482657",
+    "primary_completion": "2026-10-29",
+    "primary_completion_actual": true,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-28"
+   }
   },
   {
    "slug": "zanzalintinib-kidney-cancer-stellar-304",
@@ -600,6 +636,7 @@
   },
   {
    "slug": "padeliporfin-urothelial-cancer-enlighted",
+   "nct": "NCT04620239",
    "drug": "Padeliporfin VTP",
    "company": "ImPact Biotech",
    "ticker": null,
@@ -614,7 +651,15 @@
    "expected": "in the first quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/padeliporfin-urothelial-cancer-enlighted",
    "program_url": null,
-   "registry": null
+   "registry": {
+    "nct": "NCT04620239",
+    "primary_completion": "2026-07-01",
+    "primary_completion_actual": true,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-28"
+   }
   },
   {
    "slug": "lam-001-bronchiolitis-obliterans",
@@ -633,7 +678,15 @@
    "expected": "in the first quarter of 2027",
    "url": "https://newscience.ac/expected-trial-results/lam-001-bronchiolitis-obliterans",
    "program_url": null,
-   "registry": null
+   "registry": {
+    "nct": "NCT06018766",
+    "primary_completion": "2026-12",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-28"
+   }
   },
   {
    "slug": "sotagliflozin-hcm-sonata",
@@ -3108,7 +3161,15 @@
    "expected": "in the middle of 2027",
    "url": "https://newscience.ac/expected-trial-results/ovaprene-contraception",
    "program_url": null,
-   "registry": null
+   "registry": {
+    "nct": "NCT06127199",
+    "primary_completion": "2027-04-30",
+    "primary_completion_actual": false,
+    "earlier_completion": null,
+    "earlier_plan_on": null,
+    "moved_later": null,
+    "checked_on": "2026-12-28"
+   }
   },
   {
    "slug": "exaluren-alport-exact",
