@@ -64,6 +64,13 @@ def main():
     if len(rows) < 150 or not all(row.get("drug") and row.get("company") and row.get("source_url") and row.get("expected") for row in rows):
         sys.exit("The feed looks incomplete, so nothing was written.")
 
+    # A stale cache or an incomplete response must not erase already verified registry matches.
+    latest = DATA / "expected-trial-results.json"
+    if latest.exists():
+        previous = json.loads(latest.read_text(encoding="utf-8"))
+        if feed["read_on"] < previous["read_on"] or ("registry_note" in previous and "registry_note" not in feed):
+            sys.exit("Keeping the newer verified calendar until the live feed catches up.")
+
     DATA.mkdir(exist_ok=True)
     sheet = io.StringIO()
     writer = csv.DictWriter(sheet, fieldnames=FIELDS, extrasaction="ignore", lineterminator="\n")
