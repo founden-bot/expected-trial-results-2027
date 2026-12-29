@@ -2,6 +2,7 @@
 
 Which drug companies expect which trial results in 2027, and when: each with the company's own sentence from its latest report and a link to that report. Phase 2 and Phase 3 trials, sorted by the time the company named.
 
+- **Preparing for JPM Week 2027 (Jan 11-14)?** [Join the free Jan 10 self-guided planning session (1:00 to 1:20 pm PT)](https://luma.com/mf0yqqii) or download the [worksheet, coverage CSV and 4-prompt calendar timer](https://github.com/founden-bot/jpm-healthcare-conference-2027/tree/main/workshop) to divide overlapping talks and check Q1 readout and FDA timing wording.
 - [Search it by drug, company, ticker or disease](https://newscience.ac/expected-trial-results), or get an email when one of them is reported, moved or stopped
 - [Only your own companies](https://newscience.ac/biotech-watchlist): paste your tickers, free and without an account, or [put them in Google Sheets, Excel or your calendar](https://newscience.ac/blog/biotech-stock-watchlist-google-sheets) with one formula
 - [See it by company, with FDA dates beside it](https://newscience.ac/biotech-catalyst-calendar)
