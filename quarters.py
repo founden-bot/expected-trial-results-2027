@@ -12,7 +12,7 @@ import pathlib
 import re
 import urllib.request
 
-from update import cell
+from update import cell, shortlist_url
 
 API = f"https://api.github.com/repos/{os.environ.get('GITHUB_REPOSITORY', 'founden-bot/expected-trial-results-2027')}/releases"
 SITE = "https://newscience.ac"
@@ -64,16 +64,24 @@ def main():
         sizes = f"{len(late)} Phase 3 results"
         if early:
             sizes += f" and {len(early)} results from earlier phases"
+        late_shortlist = shortlist_url(late)
         body = [f"Companies expect **{sizes}** in {label}. We checked the announcements on "
                 f"{read_on:%B} {read_on.day}, {read_on.year}. Phase 3 includes combined Phase 2/3 trials. Each row keeps the time window the company gave.", "",
-                "## Phase 3", "", table(late)]
+                "## Phase 3", ""]
+        if late_shortlist:
+            body += [f"[Open these {len(late)} Phase 3 results as a shortlist]({late_shortlist}) to copy a team link, download Excel, or follow by email.", ""]
+        body += [table(late)]
         if tag == "2027-q1":
             broad = {"around the end of 2026 or early in 2027", "early in 2027"}
             exact = sum(r["expected"] not in broad for r in rows)
             body[0] += (f" Of these {len(rows)} results, companies placed {exact} in a named month or quarter "
                         f"and {len(rows) - exact} around the start of the year.")
         if early:
-            body += ["", "## Phase 2 and earlier", "", table(early)]
+            early_shortlist = shortlist_url(early)
+            body += ["", "## Phase 2 and earlier", ""]
+            if early_shortlist:
+                body += [f"[Open these {len(early)} results as a shortlist]({early_shortlist}) to copy a team link, download Excel, or follow by email.", ""]
+            body += [table(early)]
         if wider:
             more = sorted((r for r in waiting if r["expected"] in wider[1] and "3" in r["phase"]), key=lambda r: r["company"].lower())
             if more:
