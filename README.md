@@ -4,6 +4,7 @@ Which drug companies expect which trial results in 2027, and when: each with the
 
 - **Preparing for JPM Week 2027 (Jan 11-14)?** [Join the free Jan 10 self-guided planning session (1:00 to 1:20 pm PT)](https://luma.com/mf0yqqii) or download the [worksheet, coverage CSV and 4-prompt calendar timer](https://github.com/founden-bot/jpm-healthcare-conference-2027/tree/main/workshop) to divide overlapping talks and check Q1 readout and FDA timing wording.
 - [Search it by drug, company, ticker or disease](https://newscience.ac/expected-trial-results), or get an email when one of them is reported, moved or stopped
+- [Build a shortlist of up to 25 results](https://newscience.ac/expected-trial-results?utm_source=github&utm_medium=readme&utm_campaign=result_shortlist): bookmark trials to share a team link, download Excel with study dates and pipeline previews, or follow them by email
 - [Only your own companies](https://newscience.ac/biotech-watchlist): paste your tickers, free and without an account, or [put them in Google Sheets, Excel or your calendar](https://newscience.ac/blog/biotech-stock-watchlist-google-sheets) with one formula
 - [See it by company, with FDA dates beside it](https://newscience.ac/biotech-catalyst-calendar)
 - One part of the year on one page: Phase 3 readouts in [Q1 2027](https://github.com/founden-bot/expected-trial-results-2027/releases/tag/2027-q1), [Q2 2027](https://github.com/founden-bot/expected-trial-results-2027/releases/tag/2027-q2) and [the second half of 2027](https://github.com/founden-bot/expected-trial-results-2027/releases/tag/2027-second-half)
@@ -21,11 +22,15 @@ It is refreshed every day.
 
 ### Expected around the end of 2026 or early in 2027
 
+[Open this result as a shortlist](https://newscience.ac/expected-trial-results?utm_source=github&utm_medium=readme&utm_campaign=result_shortlist#list=JPvLpQK) to copy a team link, download Excel, or follow by email.
+
 | Drug | Company | For | Trial | Phase | Source |
 |---|---|---|---|---|---|
 | [BRIUMVI](https://newscience.ac/expected-trial-results/briumvi-subcutaneous-ms) | TG Therapeutics (TGTX) | multiple sclerosis |  | 3 | [2026-11-09](https://www.biospace.com/press-releases/tg-therapeutics-reports-third-quarter-2026-financial-results-and-raises-full-year-revenue-guidance) |
 
 ### Expected in January 2027
+
+[Open these 2 results as a shortlist](https://newscience.ac/expected-trial-results?utm_source=github&utm_medium=readme&utm_campaign=result_shortlist#list=zlHw8ZB.mwuaugJ) to copy a team link, download Excel, or follow by email.
 
 | Drug | Company | For | Trial | Phase | Source |
 |---|---|---|---|---|---|
@@ -33,6 +38,8 @@ It is refreshed every day.
 | [TX45](https://newscience.ac/expected-trial-results/tx45-ph-hfpef-apex) | Tectonic Therapeutic (TECX) | pulmonary hypertension from heart failure with preserved ejection fraction | APEX [NCT06616974](https://clinicaltrials.gov/study/NCT06616974) | 2 | [2026-11-05](https://www.biospace.com/press-releases/tectonic-therapeutic-announces-third-quarter-2026-financial-results-and-recent-business-highlights) |
 
 ### Expected early in 2027
+
+[Open these 6 results as a shortlist](https://newscience.ac/expected-trial-results?utm_source=github&utm_medium=readme&utm_campaign=result_shortlist#list=Hd0w0-N.hFDFPOB.LdIpasB.gBL9utD.a6I3wNq.odwbAvw) to copy a team link, download Excel, or follow by email.
 
 | Drug | Company | For | Trial | Phase | Source |
 |---|---|---|---|---|---|
@@ -45,11 +52,15 @@ It is refreshed every day.
 
 ### Expected in February 2027
 
+[Open this result as a shortlist](https://newscience.ac/expected-trial-results?utm_source=github&utm_medium=readme&utm_campaign=result_shortlist#list=GXbJSIA) to copy a team link, download Excel, or follow by email.
+
 | Drug | Company | For | Trial | Phase | Source |
 |---|---|---|---|---|---|
 | [ALN-6400](https://newscience.ac/expected-trial-results/aln-6400-hht) | Alnylam (ALNY) | hereditary hemorrhagic telangiectasia, an inherited bleeding disorder | [NCT06659640](https://clinicaltrials.gov/study/NCT06659640) | 2 | [2026-10-29](https://www.biospace.com/press-releases/alnylam-pharmaceuticals-reports-third-quarter-2026-financial-results-and-highlights-recent-period-progress) |
 
 ### Expected in March 2027
+
+[Open these 2 results as a shortlist](https://newscience.ac/expected-trial-results?utm_source=github&utm_medium=readme&utm_campaign=result_shortlist#list=H2pRYiv.BmaERDg) to copy a team link, download Excel, or follow by email.
 
 | Drug | Company | For | Trial | Phase | Source |
 |---|---|---|---|---|---|
@@ -57,6 +68,8 @@ It is refreshed every day.
 | [Tedopi](https://newscience.ac/expected-trial-results/tedopi-lung-cancer-artemia) | OSE Immunotherapeutics | advanced non-small cell lung cancer after immunotherapy stopped working | ARTEMIA [NCT06472245](https://clinicaltrials.gov/study/NCT06472245) | 3 | [2026-12-17](https://www.biospace.com/press-releases/ose-immunotherapeutics-reports-first-half-2026-consolidated-financial-results-and-provides-business-update) |
 
 ### Expected in the first quarter of 2027
+
+[Open the 19 Phase 3 or pivotal results as a shortlist](https://newscience.ac/expected-trial-results?utm_source=github&utm_medium=readme&utm_campaign=result_shortlist#list=-4Jhjpf.2sfBmag.iBbPCE1.Mc-xHEG.5FdxFoB.wZcQ2je.tztPM-l.fraYRg1.ledNKDo.JQ55cMD.AVbYYHU.hOiZ1JL.kItXmv6.VGdTZlj.xrmWHhZ.iTIczwV.6Kz5-ZW.S6rOw0O.yY4PHJx) to copy a team link, download Excel, or follow by email.
 
 | Drug | Company | For | Trial | Phase | Source |
 |---|---|---|---|---|---|
@@ -94,6 +107,8 @@ It is refreshed every day.
 | [elebsiran and tobevibart](https://newscience.ac/expected-trial-results/elebsiran-tobevibart-hepatitis-delta-eclipse-3) | Vir Biotechnology (VIR) | chronic hepatitis delta | ECLIPSE 3 [NCT07142811](https://clinicaltrials.gov/study/NCT07142811) | 2b | [2026-11-05](https://www.biospace.com/press-releases/vir-biotechnology-provides-corporate-update-and-reports-third-quarter-2026-financial-results) |
 
 ### Expected in the second quarter of 2027
+
+[Open these 15 results as a shortlist](https://newscience.ac/expected-trial-results?utm_source=github&utm_medium=readme&utm_campaign=result_shortlist#list=Y-_8z1y.pNWD0nf.aM5-ZLm.PZqC0bC.FVSKXpd.F0z27yO.5Y8h_aQ.nQmI2_H.jHfkBZG.JKc47Yn.qN3K1--.JVERzSQ.qXTU7Vi.2ZG_N4s.nIS3uN-) to copy a team link, download Excel, or follow by email.
 
 | Drug | Company | For | Trial | Phase | Source |
 |---|---|---|---|---|---|
@@ -176,6 +191,8 @@ It is refreshed every day.
 
 ### Expected in the middle of 2027
 
+[Open these 24 results as a shortlist](https://newscience.ac/expected-trial-results?utm_source=github&utm_medium=readme&utm_campaign=result_shortlist#list=LbuphRW.OaLODui.2t6v7cU.lixQu4E.oljorS8.xJEbR7x.KyMTvf5.dR41lQm.eyjz-MW.a2mbORF.fdsAISG.HOU6dTy.4FLM5XM.dmKTITS.H1_hBvm.PP3mbrA.dgPfCgW.q-8aPsW.bYNZbrW.6RCk47e.O9rtzsF.nF_gUMy.XeOGG_I.YDfXUVV) to copy a team link, download Excel, or follow by email.
+
 | Drug | Company | For | Trial | Phase | Source |
 |---|---|---|---|---|---|
 | [obefazimod](https://newscience.ac/expected-trial-results/obefazimod-crohns-enhance-cd) | Abivax (ABVX) | Crohn's disease | ENHANCE-CD [NCT06456593](https://clinicaltrials.gov/study/NCT06456593) | 2b | [2026-12-14](https://www.biospace.com/press-releases/abivax-presents-business-updates-and-q3-2026-financial-results) |
@@ -197,7 +214,6 @@ It is refreshed every day.
 | [ronde-cel](https://newscience.ac/expected-trial-results/ronde-cel-large-b-cell-lymphoma-pinnacle) | Lyell Immunopharma (LYEL) | relapsed or refractory large B-cell lymphoma after two or more treatments | PiNACLE | 1/2 | [2026-11-04](https://www.biospace.com/press-releases/lyell-immunopharma-reports-business-highlights-and-financial-results-for-the-third-quarter-2026) |
 | [IV Choline Chloride](https://newscience.ac/expected-trial-results/iv-choline-intestinal-failure-thrive-3) | Protara Therapeutics (TARA) | low choline in people with intestinal failure on intravenous feeding | THRIVE-3 [NCT06910943](https://clinicaltrials.gov/study/NCT06910943) | 2b | [2026-12-22](https://www.biospace.com/press-releases/protara-therapeutics-reports-positive-interim-results-from-phase-2b-open-label-dose-confirmation-phase-of-the-thrive-3-registrational-trial-of-iv-choline-chloride-in-patients-on-parenteral-support) |
 | [oral recombinant vaccine](https://newscience.ac/expected-trial-results/vaxart-oral-covid-19) | Vaxart (VXRT) | COVID-19 prevention |  | 2b | [2026-11-05](https://www.biospace.com/press-releases/vaxart-provides-business-update-and-reports-third-quarter-2026-financial-results) |
-| [avutometinib plus defactinib](https://newscience.ac/expected-trial-results/avutometinib-defactinib-lgsoc-ramp-301) | Verastem Oncology (VSTM) | recurrent low-grade serous ovarian cancer | RAMP 301 [NCT06072781](https://clinicaltrials.gov/study/NCT06072781) | 3 | [2026-11-06](https://www.biospace.com/press-releases/verastem-oncology-reports-third-quarter-2026-financial-results-and-highlights-recent-business-updates) |
 | [YCANTH](https://newscience.ac/expected-trial-results/ycanth-common-warts-cove-3) | Verrica Pharmaceuticals (VRCA) | common warts | COVE-3 [NCT07637734](https://clinicaltrials.gov/study/NCT07637734) | 3 | [2026-11-12](https://www.biospace.com/press-releases/verrica-pharmaceuticals-reports-third-quarter-2026-financial-results) |
 | [suzetrigine](https://newscience.ac/expected-trial-results/suzetrigine-diabetic-neuropathy) | Vertex (VRTX) | painful diabetic peripheral neuropathy |  | 3 | [2026-11-02](https://www.biospace.com/press-releases/vertex-reports-third-quarter-2026-financial-results) |
 | [VX-993](https://newscience.ac/expected-trial-results/vx-993-diabetic-neuropathy) | Vertex (VRTX) | painful diabetic peripheral neuropathy | [NCT06619860](https://clinicaltrials.gov/study/NCT06619860) | 2 | [2026-11-02](https://www.biospace.com/press-releases/vertex-reports-third-quarter-2026-financial-results) |
@@ -205,6 +221,8 @@ It is refreshed every day.
 | [cadisegliatin](https://newscience.ac/expected-trial-results/cadisegliatin-type-1-diabetes-catt1) | vTv Therapeutics (VTVT) | type 1 diabetes | CATT1 [NCT06334133](https://clinicaltrials.gov/study/NCT06334133) | 3 | [2026-11-05](https://www.biospace.com/press-releases/vtv-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update) |
 
 ### Expected in the third quarter of 2027
+
+[Open these 10 results as a shortlist](https://newscience.ac/expected-trial-results?utm_source=github&utm_medium=readme&utm_campaign=result_shortlist#list=2GVBmHE.-0JgMjj.VT9EOwi.AsNRhiV.Mc4BG0x.Ocel--L.GEAoOQs.RO5nADK.l8tAV2a.07dj_l1) to copy a team link, download Excel, or follow by email.
 
 | Drug | Company | For | Trial | Phase | Source |
 |---|---|---|---|---|---|
@@ -217,6 +235,7 @@ It is refreshed every day.
 | [SPY120, SPY130, and SPY230](https://newscience.ac/expected-trial-results/spy-combinations-colitis-skyline) | Spyre Therapeutics (SYRE) | ulcerative colitis | SKYLINE [NCT07012395](https://clinicaltrials.gov/study/NCT07012395) | 2 | [2026-11-03](https://www.biospace.com/press-releases/spyre-therapeutics-reports-third-quarter-2026-financial-results-and-provides-corporate-update) |
 | [zorevunersen](https://newscience.ac/expected-trial-results/zorevunersen-dravet-emperor) | Stoke Therapeutics (STOK) | Dravet syndrome, a severe childhood epilepsy | EMPEROR [NCT06872125](https://clinicaltrials.gov/study/NCT06872125) | 3 | [2026-10-30](https://www.biospace.com/press-releases/stoke-therapeutics-announces-third-quarter-2026-financial-results-and-provides-business-updates) |
 | [VCN-01](https://newscience.ac/expected-trial-results/vcn-01-pancreatic-virage2) | Theriva Biologics (TOVX) | metastatic pancreatic cancer | VIRAGE2 [NCT07701486](https://clinicaltrials.gov/study/NCT07701486) | 2a | [2026-11-12](https://www.biospace.com/press-releases/theriva-biologics-reports-third-quarter-2026-operational-highlights-and-financial-results) |
+| [avutometinib plus defactinib](https://newscience.ac/expected-trial-results/avutometinib-defactinib-lgsoc-ramp-301) | Verastem Oncology (VSTM) | recurrent low-grade serous ovarian cancer | RAMP 301 [NCT06072781](https://clinicaltrials.gov/study/NCT06072781) | 3 | [2026-12-28](https://www.biospace.com/press-releases/verastem-oncology-advances-vs-7375-kras-g12d-clinical-program-and-provides-year-end-portfolio-update) |
 
 ### Expected in the second half of 2027
 
@@ -311,12 +330,14 @@ It is refreshed every day.
 | [Haduvio](https://newscience.ac/expected-trial-results/haduvio-refractory-cough-lake) | Trevi Therapeutics (TRVI) | refractory chronic cough | LAKE [NCT07671924](https://clinicaltrials.gov/study/NCT07671924) | 2b | [2026-11-09](https://www.biospace.com/press-releases/trevi-therapeutics-reports-third-quarter-2026-financial-results-and-provides-business-updates) |
 | [verekitug](https://newscience.ac/expected-trial-results/verekitug-copd-venture) | Upstream Bio (UPB) | chronic obstructive pulmonary disease | VENTURE [NCT06981078](https://clinicaltrials.gov/study/NCT06981078) | 2 | [2026-11-10](https://www.biospace.com/press-releases/upstream-bio-reports-third-quarter-2026-financial-results-and-highlights-continued-progress) |
 | [VS-7375](https://newscience.ac/expected-trial-results/vs-7375-colorectal-target-d-203) | Verastem Oncology (VSTM) | previously treated colorectal cancer with KRAS G12D mutation | TARGET-D 203 [NCT07659795](https://clinicaltrials.gov/study/NCT07659795) | 2 | [2026-11-06](https://www.biospace.com/press-releases/verastem-oncology-reports-third-quarter-2026-financial-results-and-highlights-recent-business-updates) |
-| [VS-7375](https://newscience.ac/expected-trial-results/vs-7375-lung-target-d-202) | Verastem Oncology (VSTM) | previously treated non-small cell lung cancer with KRAS G12D mutation | TARGET-D 202 [NCT07659782](https://clinicaltrials.gov/study/NCT07659782) | 2 | [2026-11-06](https://www.biospace.com/press-releases/verastem-oncology-reports-third-quarter-2026-financial-results-and-highlights-recent-business-updates) |
+| [VS-7375](https://newscience.ac/expected-trial-results/vs-7375-lung-target-d-202) | Verastem Oncology (VSTM) | previously treated non-small cell lung cancer with KRAS G12D mutation | TARGET-D 202 [NCT07659782](https://clinicaltrials.gov/study/NCT07659782) | 2 | [2026-12-28](https://www.biospace.com/press-releases/verastem-oncology-advances-vs-7375-kras-g12d-clinical-program-and-provides-year-end-portfolio-update) |
 | [mizagliflozin](https://newscience.ac/expected-trial-results/mizagliflozin-post-bariatric-emerge) | Vogenx (VOGX) | low blood sugar after weight-loss surgery | EMERGE [NCT07760961](https://clinicaltrials.gov/study/NCT07760961) | 2b | [2026-11-06](https://www.biospace.com/press-releases/vogenx-reports-third-quarter-2026-financial-results-and-business-highlights) |
 | [XmAb942](https://newscience.ac/expected-trial-results/xmab942-ulcerative-colitis-xenith) | Xencor (XNCR) | ulcerative colitis | XENITH-UC [NCT06619990](https://clinicaltrials.gov/study/NCT06619990) | 2b | [2026-11-05](https://www.biospace.com/press-releases/xencor-reports-third-quarter-2026-financial-results) |
 | [YB-101](https://newscience.ac/expected-trial-results/yb-101-graves-direction-gd) | Yarrow Bioscience (YARW) | Graves' disease | DIRECTION-GD [NCT07682896](https://clinicaltrials.gov/study/NCT07682896) | 2a | [2026-11-12](https://www.biospace.com/press-releases/yarrow-bioscience-reports-third-quarter-2026-financial-results-and-provides-business-update) |
 
 ### Expected in the fourth quarter of 2027
+
+[Open these 8 results as a shortlist](https://newscience.ac/expected-trial-results?utm_source=github&utm_medium=readme&utm_campaign=result_shortlist#list=twFXPky.PhhsLqE.Y-o5GeJ.dr6_Ywb.NNfW8rY.apnvzDb.1Lt7-sB.knO_upc) to copy a team link, download Excel, or follow by email.
 
 | Drug | Company | For | Trial | Phase | Source |
 |---|---|---|---|---|---|
@@ -331,6 +352,8 @@ It is refreshed every day.
 
 ### Expected late in 2027
 
+[Open these 7 results as a shortlist](https://newscience.ac/expected-trial-results?utm_source=github&utm_medium=readme&utm_campaign=result_shortlist#list=WKoYlg1.qanLmVr.bxXiqkE.Jva4oyH.OynAvlM.j8S5apR.JpKIqNp) to copy a team link, download Excel, or follow by email.
+
 | Drug | Company | For | Trial | Phase | Source |
 |---|---|---|---|---|---|
 | [epetraborole](https://newscience.ac/expected-trial-results/epetraborole-abscessus-lung) | AN2 Therapeutics (ANTX) | Mycobacterium abscessus lung infection |  | 2 | [2026-11-09](https://www.biospace.com/press-releases/an2-therapeutics-reports-third-quarter-2026-financial-results-and-recent-business-and-scientific-highlights) |
@@ -342,6 +365,8 @@ It is refreshed every day.
 | [resmetirom](https://newscience.ac/expected-trial-results/resmetirom-mash-cirrhosis-maestro-outcomes) | Madrigal Pharmaceuticals (MDGL) | compensated cirrhosis from MASH, a fatty liver disease | MAESTRO-NASH OUTCOMES [NCT05500222](https://clinicaltrials.gov/study/NCT05500222) | 3 | [2026-11-03](https://www.biospace.com/press-releases/madrigal-pharmaceuticals-reports-third-quarter-2026-financial-results-and-provides-corporate-updates) |
 
 ### Expected during 2027
+
+[Open the 17 Phase 3 or pivotal results as a shortlist](https://newscience.ac/expected-trial-results?utm_source=github&utm_medium=readme&utm_campaign=result_shortlist#list=bp2pfCp.CoR0UUk.6zTPRYG.LG-uMZN.D6g0wb2.EQq8hwf.iXwxeb-.VXf_tA1.3XrBtKD.EV3s5Xa.tYkE0qm.Jn3b6Zd.MdQx_ld.QQCx5OK.ktT2nHP.XtMn9Ta.JznMypI) to copy a team link, download Excel, or follow by email.
 
 | Drug | Company | For | Trial | Phase | Source |
 |---|---|---|---|---|---|
@@ -378,6 +403,8 @@ It is refreshed every day.
 
 ### Expected by the end of 2027
 
+[Open these 8 results as a shortlist](https://newscience.ac/expected-trial-results?utm_source=github&utm_medium=readme&utm_campaign=result_shortlist#list=7suObSo.p4Rr0oA.nicfp3b.1BJun69.JanDJoL.Fa7fjdM.ft78xSg.9_xhZ83) to copy a team link, download Excel, or follow by email.
+
 | Drug | Company | For | Trial | Phase | Source |
 |---|---|---|---|---|---|
 | [icovamenib](https://newscience.ac/expected-trial-results/icovamenib-obesity-opal) | Biomea Fusion (BMEA) | obesity | OPAL | 2 | [2026-11-10](https://www.biospace.com/press-releases/biomea-fusion-reports-third-quarter-2026-financial-results-and-corporate-highlights) |
@@ -390,6 +417,8 @@ It is refreshed every day.
 | [Vafidemstat](https://newscience.ac/expected-trial-results/vafidemstat-schizophrenia-evolution) | Oryzon | negative symptoms of schizophrenia | EVOLUTION | 2b | [2026-11-10](https://www.biospace.com/press-releases/oryzon-reports-third-quarter-2026-financial-results-and-provides-corporate-update) |
 
 ### Expected in late 2027 or early 2028
+
+[Open this result as a shortlist](https://newscience.ac/expected-trial-results?utm_source=github&utm_medium=readme&utm_campaign=result_shortlist#list=bbg8ejI) to copy a team link, download Excel, or follow by email.
 
 | Drug | Company | For | Trial | Phase | Source |
 |---|---|---|---|---|---|
